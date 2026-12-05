@@ -1,0 +1,54 @@
+Pytanie: jak się ochronić przed cyberatakiem jako firma
+Id pytania: q03
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-05T20:07:04+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Ochrona firmy przed cyberatakiem wymaga podejścia wielowarstwowego (tzw. strategii obrony w głąb). Współczesne zagrożenia dotykają zarówno małych, jak i dużych przedsiębiorstw, dlatego bezpieczeństwo powinno obejmować technologię, procedury oraz ludzi. 
+
+Oto najważniejsze filary, w oparciu o które należy zabezpieczyć firmę:
+
+---
+
+### 1. Bezpieczeństwo ludzi (najsłabsze ogniwo)
+Większość ataków (w tym phishings czy ransomware) zaczyna się od błędu pracownika.
+* **Szkolenia z cyberbezpieczeństwa:** Regularnie edukuj pracowników, jak rozpoznawać podejrzane e-maile (phishing), fałszywe strony logowania czy próby podszywania się pod zarząd (tzw. *CEO fraud*).
+* **Zasada ograniczonego zaufania:** Ucz pracowników, aby nie klonowali w linki z nieznanych źródeł, nie pobierali załączników od zweryfikowanych powierzchownie nadawców i weryfikowali nietypowe prośby (np. o przelew) inną drogą komunikacji.
+
+### 2. Higiena haseł i uwierzytelnianie
+* **Uwierzytelnianie wieloskładnikowe (MFA / 2FA):** To absolutny obowiązek. Włączenie MFA (np. kod SMS, aplikacja typu Authenticator, klucz sprzętowy) na kontach mailowych, w systemach firmowych i w VPN drastycznie utrudnia przejęcie konta, nawet jeśli wycieknie hasło.
+* **Silne hasła:** Wymuszaj stosowanie długich haseł (złożonych z wielkich, małych liter, cyfr i znaków specjalnych) oraz zakazuj używania tego samego hasła do celów prywatnych i służbowych.
+* **Menedżery haseł:** Zachęcaj lub wdrażaj firmowe menedżery haseł.
+
+### 3. Aktualizacje i zarządzanie podatnościami
+* **Regularne aktualizacje:** Cyberprzestępcy często wykorzystują znane luki w oprogramowaniu, na które producenci dawno wydali łatające je aktualizacje. Aktualizuj systemy operacyjne, przeglądarki, pakiety biurowe, systemy CMS (np. WordPress) oraz routery.
+* **Automatyzacja:** Jeśli to możliwe, włącz automatyczne aktualizacje oprogramowania.
+
+### 4. Kopie zapasowe (Backup) – ostatnia deska ratunku
+W przypadku ataku ransomware (zaszyfrowanie danych i żądanie okup) dobra kopia zapasowa to często jedyny sposób na przetrwanie bez płacienia przestępcom.
+* **Zasada 3-2-1:** Miej co najmniej **3** kopie danych, na **2** różnych nośnikach, z czego **1** kopia powinna znajdować się w lokalizacji całkowicie odizolowanej (offline / w chmurze z ograniczonym dostępem, tzw. *air-gapped backup*).
+* **Testowe przywracanie:** Backup, którego nigdy nie testowano pod kątem odzyskiwania danych, w praktyce nie istnieje. Regularnie sprawdzaj, czy pliki dają się poprawnie odtworzyć.
+
+### 5. Bezpieczeństwo sieci i urządzeń
+* **Segmentacja sieci:** Oddziel sieć dla gości, sieć produkcyjną/biurową oraz urządzenia IoT (kamery, drukarki). Jeśli haker włamie się przez niezabezpieczoną kamerę, nie uzyska dostępu do głównych serwerów finansowych.
+* **Segmentacja uprawnień:** Stosuj zasadę „najmniejszych uprawnień” (Least Privilege). Pracownik powinien mieć dostęp tylko do takich zasobów, które są mu niezbędne do wykonywania obowiązków (np. dział marketingowy nie musi widzieć danych płacowych).
+* **Oprogramowanie antywirusowe / EDR:** Zwykły antywirus może nie wystarczyć. Warto zainwestować w narzędzia klasy **EDR** (Endpoint Detection and Response) lub **XDR**, które monitorują zachowanie procesów na komputerach i potrafią wykryć nietypową aktywność (np. masowe szyfrowanie plików).
+* **Bezpieczny VPN:** Pracownicy zdalni powinni łączyć się z zasobami firmy wyłącznie poprzez szyfrowane i bezpieczne połączenie VPN.
+
+### 6. Procedury i reagowanie na incydenty (Incident Response)
+* **Plan awaryjny:** Przygotuj scenariusz na wypadek ataku – kto podejmuje decyzje, kogo powiadomić (klientów, partnerów, Urząd Ochrony Danych Osobowych – UODO, jeśli doszło do wycieku danych osobowych, oraz policję / CERT Polska).
+* **Polityka czystego biurka i ekranu:** Wymuszaj blokowanie komputerów przez pracowników podczas odejścia od biurka oraz niszczenie dokumentów zawierających wrażliwe dane.
+
+### 7. Prawo i regulacje
+* Dostosuj procedury firmy do wymogów **RODO** (w przypadku przetwarzania danych osobowych).
+* Zapoznaj się z dyrektywą **NIS2** (jeśli Twoja firma działa w sektorze uznanym za kluczowy lub ważny) – nakłada ona znacznie surowsze wymogi w zakresie cyberbezpieczeństwa na przedsiębiorstwa w UE.
+
+---
+
+### Od czego zacząć?
+1. **Wykonaj audyt bezpieczeństwa:** Sprawdź (samodzielnie lub z pomocą zewnętrznej firmy IT), jak wyglądają Twoje słabe punkty.
+2. **Włącz MFA** wszędzie, gdzie to możliwe – zrobisz to szybko, a daje to ogromny skok bezpieczeństwa.
+3. **Sprawdź backupy** – upewnij się, że są robione regularnie i są odizolowane od sieci.
