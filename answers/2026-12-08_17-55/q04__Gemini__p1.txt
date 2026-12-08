@@ -1,0 +1,43 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-08T17:55:08+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Rynek ubezpieczeń cybernetycznych (*cyber insurance*) w Polsce dynamicznie się rozwija. Oferty skierowane do firm (oraz w mniejszym stopniu do klientów indywidualnych) można znaleźć w kilku głównych grupach podmiotów:
+
+### 1. Tradycyjne towarzystwa ubezpieczeniowe (TU)
+Większość dużych, powszechnie znanych ubezpieczników działających na polskim rynku posiada w swojej ofercie dedykowane polisy cyberbezpieczeństwa. Do najaktywniejszych należą m.in.:
+*   **PZU** – oferuje ubezpieczenia chroniące przed skutkami cyberataków dla małych, średnich i dużych przedsiębiorstw.
+*   **Ergo Hestia** – posiada w portfolio rozwiązania zabezpieczające firmy m.in. przed przerwą w działalności spowodowaną awarią IT czy wyciekiem danych.
+*   **Warta** – oferuje pakiety ubezpieczeń cybernetycznych z uwzględnieniem odpowiedzialności cywilnej i kosztów obsługi prawnej.
+*   **Generali** – dostarcza rozwiązania chroniące m.in. przed cyberprzestępczością i utratą danych.
+*   **Axa Partners / Allianz** – globalni ubezpieczyciele posiadający zaawansowane programy cyberbezpieczeństwa, często kierowane do średnich i dużych korporacji.
+
+### 2. Wyspecjalizowani ubezpieczyciele globalni (Line of Business / Specialty)
+Firmy, które specjalizują się w ryzykach gospodarczych i ubezpieczeniach specjalistycznych (często obsługiwane przez duże globalne korporacje brokerskie):
+*   **Chubb** – jeden z globalnych liderów w ubezpieczeniach cybernetycznych, oferujący bardzo szeroką ochronę i wsparcie ekspertów ds. kryzysowych w Polsce.
+*   **AIG** – pionier na rynku ubezpieczeń cyber w Polsce, oferujący zaawansowane polisy (np. *CyberEdge*).
+*   **Beazley** czy **Hiscox** – ubezpieczyciele znani z elastycznego podejścia do ryzyka cybernetycznego (często dostępni poprzez wyspecjalizowanych brokerów).
+
+### 3. Brokerzy ubezpieczeniowi
+Sami brokerzy nie są ubezpieczycielami (nie biorą ryzyka na siebie), ale są **kluczowym podmiotem**, przez którego najczęściej kupuje się cyberbezpieczeństwo. Duże domy brokerskie (np. **Marsh, Aon, Willis Towers Watson (WTW), Gallagher**) współpracują z wieloma towarzystwami ubezpieczeniowymi na świecie i w Polsce. Pomagają one:
+*   Przeanalizować profil ryzyka firmy.
+*   Przygotować wymaganą przez ubezpieczycieli dokumentację techniczną (audyt bezpieczeństwa).
+*   Negocjować najlepsze warunki i składkę ubezpieczeniową z różnymi TU.
+
+### 4. Partnerstwa strategiczne: Firmy IT + Ubezpieczyciele
+Często polisa cybernetyczna nie jest kupowana bezpośrednio „z ulicy”, lecz w ramach ekosystemu partnerów. Na przykład:
+*   **Firmy telekomunikacyjne i dostawcy chmury/IT** (np. Orange, T-Mobile, Asseco czy inne firmy integratorskie) często współpracują z ubezpieczycielami, oferując pakiety łączone: zabezpieczenie techniczne (zapory, monitoring SOC) wraz z polisą ubezpieczeniową na wypadek, gdyby mimo wszystko doszło do incydentu.
+
+---
+
+### Co zazwyczaj obejmuje taka oferta?
+Współczesne oferty cyberubezpieczeń u wymienionych podmiotów dzielą się zazwyczaj na dwa filary:
+1.  **Odpowiedzialność cywilna (OC) wobec osób trzecich** – koszty roszczeń klientów lub kontrahentów, których dane wyciekły, kary regulacyjne (np. administracyjne za naruszenie RODO).
+2.  **Koszty własne (First Party Losses)** – koszty powołania ekspertów ds. informatyki śledczej, negocjatorów i prawników, koszty odzyskiwania danych, koszty powiadomienia klientów, a także rekompensata za utracony zysk w czasie, gdy systemy nie działały (biznesowa przerwa w działalności – *Business Interruption*), a czasem nawet okup w przypadku ataków typu ransomware (tam, gdzie jest to legalne i dopuszczalne przez polisę).
+
+*Uwaga: Przed zakupem ubezpieczenia każdy podmiot ubezpieczeniowy wymaga od firmy przejścia szczegółowej ankiety bezpieczeństwa (np. weryfikującej stosowanie uwierzytelniania wieloskładnikowego – MFA, kopii zapasowych typu offline/immutable itp.). Brak odpowiednich zabezpieczeń technicznych może uniemożliwić zakup polisy.*
