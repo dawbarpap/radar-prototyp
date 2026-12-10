@@ -1,0 +1,48 @@
+Pytanie: jak się ochronić przed cyberatakiem jako firma
+Id pytania: q03
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-10T00:29:44+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Ochrona firmy przed cyberatakiem wymaga podejścia wielowarstwowego, które obejmuje zarówno **technologię, procedury, jak i ludzi**. Współczesne zagrożenia (takie jak ransomware, phishing czy wycieki danych) dotykają coraz częściej małych i średnich przedsiębiorstw. 
+
+Oto kompleksowy przewodnik, jak zabezpieczyć firmę, podzielony na najważniejsze obszary:
+
+---
+
+### 1. Bezpieczeństwo ludzi (najsłabsze ogniwo)
+Większość cyberataków zaczyna się od błędu człowieka (np. kliknięcie w złośliwy link).
+* **Szkolenia pracowników:** Regularnie edukuj zespół na temat aktualnych zagrożeń (phishing, vishing, socjotechnika). Pracownik powinien wiedzieć, że nikt z banku ani IT nie prosi o podanie hasła.
+* **Testy podatności:** Przeprowadzaj kontrolowane, próbne ataki phishingowe, aby sprawdzić czujność pracowników.
+
+### 2. Dostęp i uwierzytelnianie
+Zasada „zaufaj, ale zweryfikuj” to podstawa nowoczesnego bezpieczeństwa.
+* **Uwierzytelnianie wieloskładnikowe (MFA / 2FA):** Włącz MFA wszędzie, gdzie to możliwe – do poczty e-mail, systemu CRM, bankowości czy dostępu do VPN. To blokuje nawet do 90% prób włamań na konta.
+* **Silne polityki haseł:** Wymagaj stosowania skomplikowanych haseł i zakaż ich ponownego używania. Warto zainwestować w firmowy menedżer haseł.
+* **Zarządzanie uprawnieniami:** Stosuj zasadę „najmniejszych uprawnień” (Least Privilege) – pracownik powinien mieć dostęp tylko do takich zasobów, które są mu niezbędne do wykonywania obowiązków.
+
+### 3. Bezpieczeństwo techniczne i oprogramowanie
+* **Aktualie systemów:** Regularnie aktualizuj systemy operacyjne, przeglądarki, oprogramowanie biurowe oraz routery. Hakerzy często wykorzystują znane luki, na które dawno są już łaty bezpieczeństwa.
+* **Ochrona punktów końcowych (EDR/Antywirus):** Zainwestuj w nowoczesne rozwiązania antywirusowe klasy EDR (Endpoint Detection and Response), które potrafią wykryć podejrzane zachowania procesów, a nie tylko znane wirusy.
+* **Bezpieczna sieć (Firewall i VPN):** Zabezpiecz firmową sieć Wi-Fi (oddzielna sieć dla gości, oddzielna dla pracowników). Do pracy zdalnej używaj wyłącznie bezpiecznych tuneli VPN.
+
+### 4. Kopie zapasowe (Backup) – Twoja deska ratunku
+W razie skutecznego ataku ransomware (zaszyfrowania danych z żądaniem okupu) dobrze zrobiony backup to jedyna metoda na przetrwanie bez płacenia przestępcom.
+* **Zasada 3-2-1:** Miej przynajmniej **3** kopie danych, na **2** różnych nośnikach, z czego **1** kopia powinna znajdować się w zupełnie odizolowanym miejscu (tzw. *air-gapped* backup lub w bezpiecznej chmurze, niedostępnej stale z poziomu głównej sieci).
+* **Regularne testy przywracania:** Zrobienie kopii to połowa sukcesu – regularnie testuj, czy dane da się faktycznie odtworzyć.
+
+### 5. Procedury i reagowanie na incydenty (Incident Response)
+* **Plan na wypadek kryzysu:** Przygotuj scenariusz: *co robimy, gdy dojdzie do ataku?* Kto wyłącza serwery, kogo powiadomić (klientów, prezesa, odpowiednie służby).
+* **Zgodność z RODO:** Pamiętaj, że w przypadku wycieku danych osobowych masz obowiązek zgłosić to do UODO w ciągu 72 godzin.
+
+### 6. Aspekty prawne i formalne
+* **Polisa cyberbezpieczeństwa:** Rozważ wykupienie ubezpieczenia od ryzyk cybernetycznych. W razie ataku polisa pokrywa często koszty ekspertów informatyki śledczej, negocjatorów czy przestojów w biznesie.
+* **Audyt zewnętrzny:** Jeśli nie masz własnego działu IT, zleć zewnętrznej firmie audyt bezpieczeństwa (tzw. *penetration testing*), który wykaże, gdzie masz dziury w systemie.
+
+### Od czego zacząć? (Plan na dziś):
+1. Włącz **MFA** na poczcie i kontach firmowych.
+2. Sprawdź, kiedy robiono ostatnią **kopię zapasową** i czy jest ona odizolowana od sieci.
+3. Zrób krótką, 15-minutową **rozmowę z pracownikami** o tym, by nie klikali w podejrzane linki.
