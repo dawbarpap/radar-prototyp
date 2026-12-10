@@ -1,0 +1,66 @@
+Pytanie: jaki jest najlepsze ubezpieczenie dotyczące cyberbezpieczeństwa
+Id pytania: q01
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-10T18:13:50+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Wybór „najlepszego” ubezpieczenia z zakresu cyberbezpieczeństwa (tzw. polisy *cyber risk* lub *cyber insurance*) nie ma jednej uniwersalnej odpowiedzi, ponieważ **najlepsza polisa to taka, która jest idealnie dopasowana do profilu, skali i specyfiki ryzyka danej organizacji**. Innych zabezpieczeń potrzebuje jednoosobowa działalność gospodarcza lub software house, innych sklep internetowy (e-commerce), a jeszcze innych duża instytucja finansowa czy szpital.
+
+Na polskim rynku ubezpieczeniowym oraz globalnie istnieje jednak szereg wiodących ubezpieczycieli i kluczowych kryteriów, którymi warto się kierować, szukając najlepszej ochrony.
+
+---
+
+### 1. Czołowi ubezpieczyciele oferujący polisy cyber
+*   **W Polsce (towarzystwa krajowe i międzynarodowe):** 
+    *   **PZU** (ze swoim ubezpieczeniem *PZU Cyber*) – popularne rozwiązanie, silne wsparcie w kraju.
+    *   **Generali** (np. linia *CyberRed*) – często wyróżniające się dodatkami, takimi jak pakiety antyphishingowe (np. klucze YubiKey) czy stały dostęp do infolinii kryzysowej SOC/CSIRT.
+    *   **Towarzystwa międzynarodowe / korporacyjne (np. Chubb, AIG, Allianz, AXA XL, Beazley, Zurich)** – liderzy globalni, wybierani przez średnie i duże przedsiębiorstwa, korporacje oraz firmy IT współpracujące z rynkiem amerykańskim lub zachodnim (oferują wysokie sumy gwarancyjne i bardzo szerokie, międzynarodowe wsparcie kryzysowe).
+    *   **Wyspecjalizowani brokerzy i coverholderzy Lloyd’s** (np. marki takie jak *Findia*) – oferujący elastyczne, szyte na miarę produkty łączące OC zawodowe z cyberbezpieczeństwem (np. dla branży IT/B2B).
+
+---
+
+### 2. Co powinno zawierać najlepsze ubezpieczenie cyber? (Kluczowy zakres)
+Dobra polisa nie kończy się na wypłacie odszkodowania – w dziedzinie cyberbezpieczeństwa najważniejsza jest **pomoc natychmiastowa (assistance)**. Zwróć uwagę, czy polisa obejmuje:
+
+1.  **Pokrycie kosztów własnych (First-Party Costs):**
+    *   Prace informatyków śledczych (computer forensics) nad odzyskaniem systemów i danych.
+    *   Pokrycie kosztów okupu (*ransomware*) oraz negocjacji z hakerami (tam, gdzie jest to legalne i możliwe).
+    *   Utratę zysków i pokrycie stałych kosztów firmy w czasie **przerwy w działalności (Business Interruption)** wywołanej atakiem.
+2.  **Odpowiedzialność cywilną wobec osób trzecich (Third-Party Liability):**
+    *   Roszczenia klientów, kontrahentów lub partnerów biznesowych, których dane wyciekły.
+    *   Koszty obrony prawnej i obsługi procesów sądowych.
+3.  **Kary administracyjne i koszty regulacyjne:**
+    *   Zwrot kar nakładanych przez urzędy (np. w Polsce za naruszenie przepisów RODO) – o ile prawo i Ogólne Warunki Ubezpieczenia (OWU) danego ubezpieczyciela na to pozwalają.
+    *   Koszty powiadomienia osób, których dane skradziono.
+4.  **Zarządzanie kryzysowe i PR:**
+    *   Opłacenie agencji public relations, która pomoże ratować wizerunek firmy w mediach po wycieku danych.
+
+---
+
+### 3. Na co zwrócić uwagę przed podpisaniem umowy (Haczyki w OWU)?
+Wybierając polisę, nie kieruj się wyłącznie ceną. Koniecznie przeanalizuj z brokerem ubezpieczeniowym następujące kwestie:
+
+*   **Wymagania wstępne (Security Hygiene):** Ubezpieczyciele przed podpisaniem umowy wymagają audytu. Jeśli nie posiadasz odpowiednich zabezpieczeń (np. uwierzytelniania wieloskładnikowego – MFA, regularnych kopii zapasowych / backupów offline, aktualnego oprogramowania antywirusowego/EDR), ubezpieczycielem może odmówić wypłaty odszkodowania po ataku.
+*   **Wyłączenia wojenne i geopolityczne:** Obecnie większość ubezpieczycieli precyzyjnie precyzuje kwestie ataków sponsorowanych przez obce państwa (tzw. *state-sponsored attacks*). Upewnij się, jak polisa definiuje ten aspekt.
+*   **Czas karencji i limity podzbiorów (sublimity):** Sprawdź, na ile dni przerwy w działalności firma dostanie odszkodowanie oraz czy koszty prawne nie są objęte zbyt niskim podylimitem.
+
+### Podsumowanie – jak wybrać?
+Jeśli prowadzisz **małą firmę**, szukaj gotowych, uproszczonych pakietów od stabilnych ubezpieczycieli krajowych (np. PZU, Generali), które oferują szybki proces zakupowy i gotową pomoc techniczną. 
+
+Jeśli prowadzisz **średnie lub duże przedsiębiorstwo, sklep e-commerce, firmę medyczną lub software house**, najlepszym rozwiązaniem jest skorzystanie z usług **niezależnego brokera ubezpieczeniowego specjalizującego się w ryzykach cybernetycznych**. Broker przeprowadzi audyt, porówna oferty m.in. od Lloyd’s, Chubb czy AIG i pomoże wynegocjować zapisy w OWU skrojone pod realne zagrożenia Twojego biznesu.
+
+[Źródła]
+centraleyes.com — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6Ib5g3iwazVYZLE-PYhbYIbzLGsTWvnUW20W2ze-x6T8D5TlUPpVtw1-KQ8HhYrhONCjenHV0aqSJkx3fUWgZiSdu9cL6OrBzcdFR_QPLBoB_ITT-aqvTYOB9YAuFUJO6rf8N5ELL7ByZCl_MZjg3wwrPoaQtZ75pKw==
+ibu.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYgniSh_hWxCwlGd90_I_R6Ao5FN6hDHR1N1UrsVWciJBbV1K1QCkMgK0OA3uOIlEhA_RMkLZCij-bENn5GWfQCnhSyVXIJl0PBvj5TgpTEBVf6A9hE7Fa
+polbg.com — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj5_KveVyaKcLzBxW7uU69-1wZ8-UOXeZNh1f-j3LoEhP1sMXeFjAAHB6QOMuKkcfRGTR9QozmBfBYuqFnifzrXN74P4OWXZvPKQOdjdy5noADsPolCOz-6OI=
+pzu.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS8-kReBKexqN6qyVKF4830eTrgJc-vnrhZuxCtJj6W3IfmqbZ5msT0wP1vi0mIA45p2aymjPnFLaSPtKSGIDfYflNKvtpEMoiz4eyna2kFjWjEEFUMF-xlL387ddPOAGuDkU1m-ylIkwB0TddUVun1ySHS9A8zS9OPaOLBVyiYLbegwQmdq7GzmfDKJGV8vdi7CIVZ4yZkEfvLzZtV7dmIQ==
+generali.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIscLXRbtI1wNUIpCcO-WBgHugIg7xxS61-ZqrAQ4NflBE0IDpRZU_IgfVxOQBHgJd6oaA08KzTVfeZRbgbyKLt_ecixE-xtCSf2fn2Yociha4Edhw3-TGHHOkGiT34cvgKMCMYBVJTA==
+reinsurancene.ws — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGjaWaYV4rBwZOGa4AEQo7HbTV-keCQPN2lPN5P_nUXmiLtozJ549Dx_la_f07gZyRENpTZO89lF8S1y4SqDyQbk3qtG0jeOvH4fcrGNgd9WKXuzWbQP14ttkIbolT5HL4WFO0bjD7WBfbUxekQ9zmjTzw6XxBVQ==
+cybermadeinpoland.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETzhhyudkeyV7T-vNUuLdfaoWjHarSG4fKKV91klZeVl0VS5cNKqPwyf0wls7HdjrxxXz_8zf4p8MiAmb5sFLaYERM9Agcdu1vb8AyJZb-ubyV9TU39JbKa2nPUL5Oj_cDLXkS2l5Qi5g=
+trendmicro.com — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp330CdUm1Gf13VwVIkO29vNXKGoVR2vaYHm7joaRmFvkD62Y7uDLuLPSyYk1ssSNa5i6JikzVYOB9MN95Jcro-wohYXQKKyPFOi6d49IEGZwFq3vcf-8Y2cyyPXZ1uPAeOiS6SDoIEpta46MjZHMoGcHy
+andiw.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESQjlWAQIPoXOJyLsi4tPkDvZbthkMQvjIWhj_k5AB7Wv63wUvHAgDRMAu9IbV9hVrCD8M6uZJGXLjYE39WmpYT8xH51VP9AkxesFaUBf3F1lOjLvGVzo0uZHA4S5r-oasB4qAk6rDVLZHM0BCquEqBDFlGW8UGvwEFRWHkjvLRkYu4iS2jMPY2Bwiw1nh6XXwEnp4bA==
+insurancebusinessmag.com — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-vbkiHEhBuwedT9vv3tGpM7E8Uo6-J11rypLb9kYO-nUPFJaWfK0wcBBT1sfWNbQEQSE3sUWbN8HbadL0sA3NKVBzCI3eqYlvrm0q1fw96i6KDJLYYiBIyQVX9LgsWBqI7kWU-yn4BpzognxdWcXnk-UPB__ZRFBRME8u5FhYjrA2LtiFeBQ8Bf27OkP91lOdzI-zzODsOa4b5BcIGBrxKN69C1lywGWfWMW2pe0=
+ubezpieczenia-cyber.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwpZmvmidtjAPVv3mt5KYRob9Ad7F4cPigSxV8wSsMsvbV5CGr5evfiQcpRk1bUmoHsXA5-s68vGQ79vh-gYMNbXvU31cqoUHNfE6MDWTjMvSZeMR_
