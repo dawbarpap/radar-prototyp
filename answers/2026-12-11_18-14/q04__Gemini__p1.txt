@@ -1,0 +1,43 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-11T18:14:59+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cybeubezpieczenie (ubezpieczenie ryzyka cybernetycznego) w Polsce jest oferowane przez wiele podmiotów z sektora ubezpieczeniowego. Ze względu na rosnącą złożoność zagrożeń, oferty te stale ewoluują, a polisy często obejmują nie tylko samą rekompensatę finansową, ale również wsparcie ekspertów (ds. IT, prawników, specjalistów ds. PR) w momencie incydentu.
+
+Oto główne grupy podmiotów oferujących cyberubezpieczenia na polskim rynku:
+
+### 1. Wiodące towarzystwa ubezpieczeniowe (TU) działające w Polsce
+Większość dużych, uniwersalnych ubezpieczycieli posiada w swojej ofercie dedykowane produkty dla firm (często podzielone na małe/średnie firmy oraz duże korporacje):
+* **PZU** – oferuje ubezpieczenia cyberbezpieczeństwa m.in. dla małych, średnich i dużych przedsiębiorstw, chroniąc przed skutkami ataków hakerskich, wycieków danych czy przerw w działalności.
+* **Ergo Hestia** – posiada w portfolio rozwiązania zabezpieczające firmy przed ryzykami cyfrowymi i odpowiedzialnością cywilną z tym związaną.
+* **Warta** – oferuje ochronę ubezpieczeniową dla biznesu obejmującą m.in. koszty odzyskiwania danych, obsługi prawnej czy przerw w biznesie.
+* **Allianz** – globalny ubezpieczyciel z silną pozycją w Polsce, oferujący zaawansowane pakiety cyberbezpieczeństwa (często dla średnich i dużych podmiotów).
+* **Generali** – ma w swojej ofercie produkty chroniące przed skutkami cyberprzestępczości i naruszeń ochrony danych (RODO).
+* **Towarzystwa specjalistyczne (np. Chubb, AIG / Chartis, RSA)** – często obsługują bardziej skomplikowane ryzyka korporacyjne, duże korporacje, a także podmioty o zasięgu międzynarodowym, oferując wysokie sumy gwarancyjne i szyte na miarę umowy.
+
+### 2. Brokerzy ubezpieczeniowi
+Jeśli firma chce dobrać optymalną polisę, często korzysta z usług **brokerów ubezpieczeniowych** (np. Aon, Marsh, Willis Towers Watson, Brokers Union i wielu mniejszych). 
+* Broker nie jest ubezpieczycielem, ale działa w imieniu klienta.
+* Analizuje profil ryzyka konkretnej firmy, porównuje oferty wielu towarzystw ubezpieczeniowych i pomaga negocjować najkorzystniejsze warunki oraz składkę.
+
+### 3. Banki i instytucje finansowe (w ramach partnerstw)
+Niektóre banki komercyjne w Polsce oferują swoim klientom korporacyjnym lub firmom z sektora MŚP możliwość dokupienia ubezpieczenia cybernetycznego jako dodatek do konta firmowego lub kredytu. Zazwyczaj banki współpracują w tym zakresie z konkretnym towarzystwem ubezpieczeniowym (bancassurance).
+
+### 4. Partnerstwa ubezpieczycieli z firmami IT / Telco
+Ciekawym trendem na rynku jest łączenie ubezpieczeń z realnym wsparciem technicznym. Niektóre firmy z branży telekomunikacyjnej lub dostawcy oprogramowania i rozwiązań cybersecurity oferują pakiety łączone: **narzędzie ochrony technicznej + polisa ubezpieczeniowa** pokrywająca straty, gdy technologia zawiedzie.
+
+---
+
+### Co zazwyczaj obejmuje takie ubezpieczenie?
+Niezależnie od wybranego podmiotu, dobre cyberubezpieczenie zazwyczaj pokrywa:
+1. **Koszty własne firmy:** np. przywrócenie danych, usunięcie złośliwego oprogramowania, koszty śledztwa informatycznego (forensics), a także utracony zysk w czasie przestoju (Business Interruption).
+2. **Odpowiedzialność cywilną wobec osób trzecich:** roszczenia klientów lub kontrahentów, których dane wyciekły.
+3. **Kary administracyjne:** np. kary finansowe związane z RODO (o ile polisa i prawo lokalne na to pozwalają – zakres ten bywa restrykcyjnie regulowany).
+4. **Koszty kryzysowe i PR:** wynagrodzenie prawników, specjalistów ds. zarządzania kryzysowego i wizerunku, a w niektórych przypadkach również obsługę okupu (choć rynek ubezpieczeniowy coraz bardziej zaostrza politykę wobec płacenia okupu cyberprzestępcom).
+
+*Wskazówka: Zanim podpiszesz umowę, ubezpieczyciele niemal zawsze wymagają przeprowadzenia audytu bezpieczeństwa IT (tzw. ankiety bezpieczeństwa). Brak wdrożonych podstawowych zabezpieczeń (np. uwierzytelniania wieloskładnikowego – MFA, regularnych kopii zapasowych – backupów) może być powodem odmowy wypłaty odszkodowania lub w ogóle uniemożliwić zakup polisy.*
