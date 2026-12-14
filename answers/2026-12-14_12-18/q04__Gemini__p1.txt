@@ -1,0 +1,47 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-14T12:18:43+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Na polskim rynku ofertę **ubezpieczeń cyberbezpieczeństwa (cyber insurance)** dla firm oraz (rzadziej) klientów indywidualnych zapewnia coraz więcej podmiotów. Ze względu na rosnącą skalę zagrożeń cyfrowych, segment ten dynamicznie się rozwija. 
+
+Oto główne grupy podmiotów oferujących takie ubezpieczenia:
+
+### 1. Towarzystwa Ubezpieczeniowe (Ubezpieczyciele bezpośredni)
+Wiele tradycyjnych zakładów ubezpieczeń wprowadziło do swoich portfolio dedykowane polisy cybernetyczne, często kierowane do małych, średnich i dużych przedsiębiorstw (SME oraz korporacji). Do najważniejszych należą:
+*   **PZU** – oferuje ubezpieczenia cyberbezpieczeństwa m.in. z pakietami ochrony przed atakami hakerskimi, wyciekiem danych czy przerwą w działalności.
+*   **Ergo Hestia** – posiada w ofercie rozwiązania chroniące firmy przed ryzykami cyfrowymi i odpowiedzialnością za naruszenie RODO.
+*   **Allianz** – globalny ubezpieczyciel oferujący zaawansowane polisy cyber dla biznesu, obejmujące koszty ekspertów ds. IT, PR czy obsługi prawnej.
+*   **Warta** – zapewnia ochronę w ramach ubezpieczeń mienia i odpowiedzialności cywilnej z rozszerzeniami na cyberprzestępczość.
+*   **Generali** – oferuje ubezpieczenia chroniące przed skutkami cyberataków, kradzieży danych i utraty zysków.
+*   **Axa XL / Chubb / AIG** – międzynarodowi giganci specjalizujący się w ubezpieczeniach dla średnich i dużych przedsiębiorstw, oferujący bardzo szerokie i skrojone na miarę pakiety (tzw. *standalone cyber insurance*).
+
+### 2. Brokerzy Ubezpieczeniowi
+Brokerzy nie są bezpośrednimi ubezpieczycielami, ale **pośredniczą** w zawieraniu umów. Są kluczowi przy ubezpieczeniach cybernetycznych, ponieważ polisy te są skomplikowane i wymagają dokładnej analizy ryzyka w danej firmie. Brokerzy pomagają dobrać odpowiedni produkt od ubezpieczycieli krajowych lub zagranicznych (np. z rynku Lloyd’s of London). Do znanych brokerów należą m.in. **Marsh, Aon, WTW (Willis Towers Watson), Gallagher** czy polscy brokerzy regionalni.
+
+### 3. Banki i Instytucje Finansowe (często we współpracy z ubezpieczycielami)
+Niektóre banki oferują swoim klientom biznesowym (np. w ramach kont firmowych) pakiety assistance IT lub ubezpieczenia cyberbezpieczeństwa jako dodatek do rachunku lub kredytu. Są to zazwyczaj polisy o mniejszej sumie ubezpieczenia, tworzone we współpracy z towarzystwami ubezpieczeniowymi.
+
+### 4. Dostawcy usług IT, telekomunikacyjnych i cyberbezpieczeństwa
+Choć nie są to stricte firmy ubezpieczeniowe, coraz częściej na rynku pojawiają się oferty hybrydowe. Firmy z branży IT lub operatorzy telekomunikacyjni oferują usługi ochrony technicznej (np. zapory, audyty, monitory SOC), do których **dołączają gwarancję finansową lub polisę** ubezpieczeniową realizowaną we współpracy z ubezpieczycielem partnerem.
+
+---
+
+### Co zazwyczaj obejmuje taka polisa?
+Oferty poszczególnych podmiotów różnią się detalami, ale standardowa polisa cyberbezpieczeństwa dla firmy zazwyczaj pokrywa:
+1.  **Koszty własne (First-party costs):**
+    *   Przywrócenie systemów informatycznych i odzyskanie danych po ataku (np. ransomware).
+    *   Koszty obsługi kryzysowej, specjalistów IT i informatyki śledczej.
+    *   Koszty doradztwa prawnego i public relations (zarządzanie wizerunkiem).
+    *   Utracony zysk (pokrycie strat) w czasie przerwy w działalności wywołanej atakiem.
+    *   Koszty okupu (w niektórych polisach i pod warunkiem spełnienia restrykcyjnych warunków).
+2.  **Odpowiedzialność cywilna wobec osób trzecich (Third-party liability):**
+    *   Roszczenia klientów lub kontrahentów, których dane wyciekły.
+    *   Kary administracyjne (np. związane z RODO – o ile prawo danego kraju na to pozwala).
+    *   Koszty postępowań sądowych i odszkodowań.
+
+*Wskazówka: Zanim firma zdecyduje się na konkretny podmiot, ubezpieczyciele zazwyczaj wymagają szczegółowego audytu bezpieczeństwa (np. posiadania kopii zapasowych offline, uwierzytelniania wieloskładnikowego – MFA, aktualnego oprogramowania).*
