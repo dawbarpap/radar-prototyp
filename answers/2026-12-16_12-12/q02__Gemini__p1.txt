@@ -1,0 +1,39 @@
+Pytanie: jakie są skutki cyberataku na firmy
+Id pytania: q02
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-16T12:12:40+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cyberatak na firmę może wywołać lawinę negatywnych skutków, które dotykają nie tylko sfinansów, ale również operacji, reputacji oraz relacji z klientami. Skutki te można podzielić na kilka głównych kategorii:
+
+### 1. Skutki finansowe
+* **Bezpośrednie straty pieniężne:** Kradzież środków z kont bankowych, oszustwa finansowe (np. podszywanie się pod kontrahentów lub zarząd – tzw. *CEO fraud*) oraz koszty opłacenia okupu (w przypadku ransomware), choć eksperci zazwyczaj odradzają płacenie.
+* **Koszty naprawy i remediacji:** Konieczność zatrudnienia zewnętrznych specjalistów ds. cyberbezpieczeństwa i informatyki śledczej w celu zbadania incydentu, zabezpieczenia systemu i usunięcia złośliwego oprogramowania.
+* **Inwestycje w nową infrastrukturę:** Często po ataku trzeba wymienić sprzęt, wdrożyć nowe systemy bezpieczeństwa, oprogramowanie antywirusowe czy zapory sieciowe.
+
+### 2. Przerwy w działalności operacyjnej (przestoje)
+* **Paraliż pracy:** Blokada dostępu do komputerów, danych, poczty e-mail czy systemów ERP/CRM uniemożliwia normalne funkcjonowanie firmy.
+* **Strata przychodów:** Wstrzymanie produkcji, brak możliwości realizacji zamówień, obsługi klientów czy sprzedaży (szczególnie bolesne dla sklepów internetowych i firm produkcyjnych).
+* **Koszty nadgodzin i alternatywnych rozwiązań:** Praca w trybie awaryjnym lub ręcznym generuje dodatkowe koszty i drastycznie obniża wydajność.
+
+### 3. Konsekwencje prawne i regulacyjne
+* **Kary finansowe za naruszenie RODO:** Jeśli w wyniku cyberataku wyciekną dane osobowe klientów lub pracowników, a firma nie wdrożyła odpowiednich zabezpieczeń, urzędy ochrony danych mogą nałożyć ogromne kary pieniężne (do 20 mln euro lub 4% obrotu rocznego).
+* **Pozwy cywilne i odszkodowania:** Klienci, których dane zostały ujawnione, oraz partnerzy biznesowi mogą wytoczyć firmie procesy sądowe o odszkodowanie za poniesione straty lub niedopełnienie obowiązków związanych z ochroną danych.
+
+### 4. Utrata reputacji i zaufania
+* **Odpływ klientów:** Utrata zaufania to często najbardziej długotrwały skutek. Klienci wolą powierzyć swoje dane i pieniądze konkurencji, która nie miała problemów z bezpieczeństwem.
+* **Negatywny rozgłos w mediach:** Informacje o wycieku danych czy paraliżu firmy szybko trafiają do mediów, co niszczy markę budowaną przez lata.
+* **Utrata pozycji rynkowej:** Partnerzy biznesowi, dostawcy i inwestorzy mogą wycofać się ze współpracy, obawiając się ryzyka powiązania z podatną na ataki organizacją.
+
+### 5. Utrata lub kradzież cennych danych
+* **Kradzież własności intelektualnej:** Wykradzenie projektów, tajemnic handlowych, kodów źródłowych czy patentów, które mogą trafić do konkurencji.
+* **Utrata danych historycznych:** Bezpowrotne zniszczenie baz danych, księgowości czy dokumentacji (jeśli kopie zapasowe były nieaktualne lub również zostały zainfekowane).
+
+### 6. Wpływ na pracowników
+* **Spadek morale:** Stres związany z awarią, obwinianie się nawzajem, a także obawy o utratę pracy w wyniku kryzysu finansowego firmy.
+* **Kradzież danych pracowniczych:** W przypadku wycieku danych pracowników (PESEL, adresy, zarobki), osoby te stają się narażone na kradzież tożsamości i próby wyłudzeń (phishing).
+
+**Podsumowując:** Cyberatak to dla firmy nie tylko problem czysto techniczny, ale poważny kryzys biznesowy, który w skrajnych przypadkach – szczególnie mniejszych i średnich przedsiębiorstw, których nie stać na przestoje i koszty – może doprowadzić do **upadłości i zamknięcia działalności**.
