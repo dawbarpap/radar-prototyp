@@ -1,0 +1,44 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-17T06:16:10+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Na polskim rynku cybeubezpieczenia (ubezpieczenia od ryzyka cybernetycznego) oferuje coraz więcej instytucji finansowych. Ze względu na rosnącą złożoność tych polis, są one zazwyczaj dostępne w ofertach dla firm (od mikroprzedsiębiorstw po korporacje), choć pojawiają się też nieliczne rozwiązania dla klientów indywidualnych.
+
+Główne kategorie podmiotów oferujących cyberubezpieczenia to:
+
+### 1. Tradycyjne towarzystwa ubezpieczeniowe (zakłady ubezpieczeń)
+Większość wiodących ubezpieczycieli posiadających licencję w Polsce ma w swojej ofercie dedykowane produkty dla biznesu. Do najaktywniejszych należą m.in.:
+* **PZU** – oferuje ubezpieczenia chroniące przed skutkami cyberataków, często w pakietach dla małych, średnich i dużych przedsiębiorstw.
+* **Warta** – posiada w ofercie kompleksowe ubezpieczenia ryzyka cybernetycznego (np. *Warta Cyber*).
+* **Ergo Hestia** – oferuje ochronę m.in. w ramach produktów dedykowanych dla firm (np. dedykowane klauzule i polisy cyber).
+* **Allianz** – globalny ubezpieczyciel z silną pozycją w segmencie ubezpieczeń ryzyk cybernetycznych dla średnich i dużych przedsiębiorstw.
+* **Axa Partners / AXA XL** – specjalizują się zarówno w rozwiązaniach dla mniejszych firm, jak i w skomplikowanych programach ubezpieczeniowych dla korporacji.
+* **Generali** – oferuje pakiety ubezpieczeń dla małych i średnich przedsiębiorstw (MŚP) z opcjami cyber.
+* **Colonnade Insurance** – znany na polskim rynku z wyspecjalizowanych produktów ubezpieczeniowych dla biznesu, w tym cyber.
+* **Hiscox** – międzynarodowy ubezpieczyciel silnie wyspecjalizowany m.in. w ubezpieczeniach odpowiedzialności cywilnej i ryzykach cyfrowych (cyber insurance) dla firm oraz wolnych zawodów.
+
+### 2. Brokerzy ubezpieczeniowi
+Brokerzy nie są ubezpieczycielami (nie biorą ryzyka na siebie), ale są kluczowym podmiotem, przez który wiele firm kupuje cyberubezpieczenia. 
+* Brokerzy (np. **Marsh, Aon, Willis Towers Watson (WTW), Gallagher, Leader Insurance** i inni) reprezentują interesy klienta.
+* Analizują profil ryzyka danej firmy, a następnie przeszukują rynek (często również rynek międzynarodowy, np. Lloyd’s of London) i negocjują szytą na miarę polisę oraz najkorzystniejsze warunki i składkę.
+
+### 3. Syndykaty ubezpieczeniowe (np. Lloyd’s of London)
+* Choć Lloyd’s nie jest tradycyjną firmą ubezpieczeniową z biurem na rogu, to właśnie tam (za pośrednictwem akredytowanych brokerów) trafiają największe i najbardziej skomplikowane ryzyka cybernetyczne polskich przedsiębiorstw o globalnym zasięgu lub dużej skali działalności.
+
+### 4. Partnerstwa strategiczne: Firmy IT / Telco + Ubezpieczyciele
+Coraz częściej ubezpieczenie cybernetyczne nie jest kupowane „wprost” z ulicy, lecz jako element szerszego ekosystemu bezpieczeństwa:
+* **Operatorzy telekomunikacyjni** oraz **dostawcy usług IT / cyberbezpieczeństwa** – w ramach partnerstw z towarzystwami ubezpieczeniowymi oferują swoim klientom biznesowym pakiety łączące ochronę techniczną (np. zapory, audyty, monitoring SOC) z polisą ubezpieczeniową pokrywającą straty finansowe.
+
+---
+
+### Co zazwyczaj obejmuje takie ubezpieczenie?
+Podmioty oferujące cyberubezpieczenia najczęściej konstruują oferty wokół dwóch filarów:
+1. **Własne straty firmy:** koszty odzyskiwania danych, koszty przerw w działalności (utracony zysk), koszty okupu (jeśli jest legalny i uzasadniony w danej jurysdykcji – tzw. ransomware), koszty powiadomienia klientów o wycieku danych.
+2. **Odpowiedzialność cywilna (OC) wobec osób trzecich:** roszczenia klientów lub kontrahentów, których dane wyciekły, kary administracyjne (np. z tytułu RODO – o ile prawo na to pozwala w danym kraju), koszty obsługi prawnej i kryzysowego PR.
+
+*Wskazówka:* Zanim ubezpieczyciel zgodzi się wystawić polisę cybernetyczną, zazwyczaj wymaga przejścia szczegółowego **audytu bezpieczeństwa IT** (pyta m.in. o uwierzytelnianie wieloskładnikowe – MFA, polityki kopii zapasowych, aktualizacje systemów).

@@ -1,0 +1,43 @@
+Pytanie: jakie są skutki cyberataku na firmy
+Id pytania: q02
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-17T06:16:10+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cyberatak na firmę może wywołać lawinę negatywnych skutków, które dotykają nie tylko finansów, ale również reputacji, relacji z klientami oraz ciągłości działania całego przedsiębiorstwa. Skutki te można podzielić na kilka głównych kategorii:
+
+### 1. Straty finansowe
+To zazwyczaj pierwszy i najbardziej widoczny skutek. Obejmują one:
+* **Okup (Ransomware):** Koszty związane z żądaniem okupu przez hakerów za odzyskanie dostępu do zasobów (choć płacenie go nie gwarantuje odzyskania danych).
+* **Koszty naprawy i śledztwa:** Konieczność zatrudnienia zewnętrznych ekspertów ds. cyberbezpieczeństwa i informatyki śledczej w celu opanowania sytuacji i zabezpieczenia systemów.
+* **Utrata przychodów:** Przestoje w działalności oznaczają brak możliwości sprzedaży produktów lub świadczenia usług.
+* **Grzywny i kary regulacyjne:** W przypadku wycieku danych osobowych (np. klientów czy pracowników), organy nadzorcze (w Polsce UODO) mogą nałożyć ogromne kary finansowe na podstawie przepisów takich jak RODO.
+
+### 2. Przerwa w działalności operacyjnej (Downtime)
+Atak (np. przeciążeniowy DDoS lub szyfrujący ransomware) może całkowicie sparaliżować infrastrukturę IT firmy:
+* Brak dostępu do poczty e-mail, systemów ERP, CRM czy sklepów internetowych.
+* Wstrzymanie produkcji w fabrykach korzystających ze zautomatyzowanych systemów (OT/IoT).
+* Konieczność powrotu do procedur papierowych, co drastycznie spowalnia procesy biznesowe.
+
+### 3. Utrata lub kradzież danych
+Hakerzy mogą ukraść, zmodyfikować lub bezpowrotnie skasować cenne informacje:
+* **Dane poufne i własność intelektualna:** Projekty, patenty, strategie biznesowe czy kod źródłowy mogą trafić w ręce konkurencji lub zostać opublikowane w Dark Necie.
+* **Dane klientów i pracowników:** Numery PESEL, dane kart kredytowych, adresy czy historia zakupów, co wiąże się z ryzykiem kradzieży tożsamości dla poszkodowanych osób.
+
+### 4. Kryzys wizerunkowy i utrata zaufania
+Reputację buduje się latami, a stracić ją można w kilka godzin:
+* Informacja o udanym cyberataku i wycieku danych często trafia do mediów, co odstrasza obecnych i potencjalnych klientów.
+* Partnerzy biznesowi i inwestorzy mogą utracić zaufanie do firmy jako bezpiecznego kontrahenta, co prowadzi do zrywania umów.
+
+### 5. Konsekwencje prawne i roszczenia
+* Osoby, których dane wyciekły, mogą wytoczyć firmie procesy cywilne i domagać się odszkodowań za poniesione szkody.
+* Partnerze biznesowi mogą pozwać firmę za niewywiązanie się z umów z powodu przestoju w działalności.
+
+### 6. Wpływ na pracowników
+* **Stres i wypalenie:** Dział IT i zarząd muszą pracować pod ogromną presją godzinami lub dniami, aby przywrócić systemy do życia.
+* **Utrata miejsc pracy:** W skrajnych przypadkach (gdy koszty ataku przewyższają płynność finansową firmy) przedsiębiorstwo może ogłosić bankructwo, co skutkuje zwolnieniami grupowymi.
+
+Warto pamiętać, że współczesne cyberataki rzadko uderzają tylko w jeden aspekt – zazwyczaj pociągają za sobą efekt domina, w którym straty technologiczne szybko przekształcają się w kryzys biznesowy i prawny.
