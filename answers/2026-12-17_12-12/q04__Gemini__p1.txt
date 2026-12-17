@@ -1,0 +1,44 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-17T12:12:12+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cybeubezpieczenie (ubezpieczenie cybernetyczne) na polskim rynku oferuje coraz więcej firm, głównie w odpowiedzi na rosnącą liczbę cyberataków i zaostrzenie przepisów (takich jak unijna dyrektywa NIS2 czy RODO). 
+
+Główne kategorie podmiotów oferujących takie polisy to:
+
+### 1. Towarzystwa Ubezpieczeniowe (zakłady ubezpieczeń)
+Większość tradycyjnych i dużych ubezpieczycieli posiada obecnie w swojej ofercie dedykowane produkty dla firm (a czasem także dla klientów indywidualnych). Do najaktywniejszych na polskim rynku należą m.in.:
+* **PZU** – oferuje ubezpieczenia cyberbezpieczeństwa m.in. dla małych, średnich i dużych przedsiębiorstw.
+* **Allianz** – posiada szeroką ofertę ochronną dla biznesu przed skutkami cyberataków.
+* **Ergo Hestia** – oferuje pakiety ubezpieczeń chroniące przed ryzykami cyfrowymi.
+* **Warta** – ma w portfolio rozwiązania ubezpieczeniowe dla firm zabezpieczające m.in. ciągłość biznesu i odpowiedzialność cywilną.
+* **Generali** – oferuje ubezpieczenia ryzyka cybernetycznego dla przedsiębiorstw.
+* **AIG** (oraz inne międzynarodowe korporacje ubezpieczeniowe, np. **Chubb** czy **RSA/Tuz**) – specjalizują się w zaawansowanych polisach *Cyber Liability* dla średnich i dużych korporacji, w tym międzynarodowych.
+
+### 2. Brokerzy ubezpieczeniowi
+Brokerzy nie są bezpośrednio ubezpieczycielami, ale są kluczowym podmiotem na rynku. Działają w imieniu i na rzecz klienta (firmy szukającej polisy). 
+* Pomagają zdefiniować ryzyko cybernetyczne w danej organizacji,
+* Negocjują warunki z różnymi towarzystwami ubezpieczeniowymi,
+* Pomagają dobrać szytą na miarę polisę (ponieważ standardowe ubezpieczenia cyber bywają skomplikowane i wymagają dokładnej analizy IT).
+
+### 3. Firmy technologiczne, telekomunikacyjne i banki (jako partnerzy ubezpieczeniowi)
+Często ubezpieczenie cybernetyczne nie jest kupowane bezpośrednio w urzędzie ubezpieczyczalni, lecz jako element szerszego pakitu usług:
+* **Operatorzy telekomunikacyjni i dostawcy usług IT (MSP/MSSP):** Oferują swoim klientom biznesowym pakiety łączące ochronę techniczną (np. antywirusy, zapory sieciowe, audyty) z polisą ubezpieczeniową, często we współpracy z konkretnym ubezpieczycielem.
+* **Banki:** Niektóre banki handlowe oferują swoim klientom korporacyjnym lub w ramach kont firmowych dostęp do preferencyjnych ubezpieczeń cybernetycznych (często we współpracy z wybranym towarzystwem ubezpieczeń).
+
+---
+
+### Co zazwyczaj obejmuje takie ubezpieczenie?
+Oferty poszczególnych podmiotów mogą się różnić, ale standardowe cyberubezpieczenie chroni przed:
+1. **Kosztem reakcji na incydent:** Wynagrodzenie ekspertów ds. IT i informatyki śledczej, koszty powiadomienia klientów o wycieku danych.
+2. **Odpowiedzialnością cywilną:** Roszczenia osób trzecich (klientów, partnerów biznesowych) za wyciek ich danych osobowych lub poufnych.
+3. **Przerwą w działalności (Business Interruption):** Utracone zyski i stałe koszty firmy w czasie, gdy systemy nie działały z powodu ataku (np. ransomware).
+4. **Kosztem okupu (Cyber Extortion):** W niektórych polisach (i pod pewnymi warunkami prawnymi) pokrycie kosztów negocjacji lub samego okupów w przypadku zablokowania systemów.
+5. **Kary administracyjne:** O ile pozwala na to polskie i unijne prawo (ubezpieczenie kar administracyjnych za RODO bywa ograniczone przepisami prawa ubezpieczeniowego, ale koszty obsługi prawnej są zazwyczaj pokrywane).
+
+Jeśli interesuje Cię konkretna polisa, najrozsądniej jest skonsultować się z **niezależnym brokerem ubezpieczeniowym**, który przeanalizuje profil działalności i specyfikę IT Twojej firmy, a następnie dobierze ofertę od najlepiej dopasowanego ubezpieczyciela.

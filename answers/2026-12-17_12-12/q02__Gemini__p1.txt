@@ -1,0 +1,36 @@
+Pytanie: jakie są skutki cyberataku na firmy
+Id pytania: q02
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-17T12:12:12+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cyberatak na firmę może nieść ze sobą bardzo poważne konsekwencje, które rzadko ograniczają się wyłącznie do chwilowego zablokowania komputera. Skutki te można podzielić na kilka głównych kategorii:
+
+### 1. Straty finansowe
+* **Okup (Ransomware):** W przypadku ataku szyfrującego dane, hakerzy często żądają okupu w zamian za klucz odszyfrujący (choć zapłata nie gwarantuje odzyskania danych).
+* **Koszty przestoju biznesu:** Każda godzina niedziałania systemów to wymierne straty w sprzedaży, produkcji i realizacji usług.
+* **Koszty naprawy i śledztwa:** Konieczność zatrudnienia ekspertów ds. cyberbezpieczeństwa (forensics), informatyków i prawników do opanowania sytuacji.
+* **Kary regulacyjne:** Wprowadzenie RODO oraz innych przepisów sprawia, że za wyciek danych grożą gigantyczne kary finansowe nakładane przez organy nadzorcze.
+
+### 2. Utrata lub kradzież danych
+* **Dane klientów i pracowników:** Wyciek wrażliwych danych osobowych (PESEL, adresy, numery kart kredytowych, hasła) może prowadzić do kradzieży tożsamości poszkodowanych osób.
+* **Własność intelektualna:** Hakerzy mogą ukraść tajemnice handlowe, projekty produktów, kody źródłowe oprogramowania czy strategie marketingowe i przekazać je konkurencji lub sprzedać w darknecie.
+
+### 3. Skutki prawne i odpowiedzialność cywilna
+* **Pozwy zbiorowe i indywidualne:** Klienci, których dane wyciekły, mogą wytoczyć firmie procesy o odszkodowanie za niedopełnienie obowiązków związanych z ochroną danych.
+* **Odpowiedzialność zarządu:** W skrajnych przypadkach członkowie zarządu mogą ponieść odpowiedzialność prawną, jeśli zaniedbali standardowe procedury bezpieczeństwa.
+
+### 4. Utrata reputacji i zaufania
+* **Odejście klientów:** Klienci tracą zaufanie do firmy, która nie potrafiła zabezpieczyć ich danych, i masowo przechodzą do konkurencji.
+* **Negatywny wizerunek w mediach:** Informacje o wycieku danych lub ataku szybko trafiają do mediów, co niszczy markę budowaną często przez całe lata.
+* **Utrata partnerów biznesowych:** Inne firmy mogą zerwać współpracę w obawie przed przeniesieniem się zagrożenia na ich własne systemy.
+
+### 5. Paraliż operacyjny
+* **Zatrzymanie produkcji:** W firmach produkcyjnych czy logistycznych przejęcie kontroli nad systemami OT/IoT może doprowadzić do całkowitego wstrzymania pracy linii produkcyjnych czy łańcuchów dostaw.
+* **Paraliż komunikacji:** Utrata dostępu do poczty e-mail, wewnętrznych komunikatorów i systemów ERP uniemożliwia bieżące zarządzanie firmą.
+
+### Podsumowanie
+Dla wielu mniejszych firm skutki udanego cyberataku są na tyle druzgocące, że prowadzą one do **bankructwa w ciągu kilku miesięcy** od incydentu. Dlatego coraz większy nacisk kładzie się nie tylko na reagowanie (remediację), ale przede wszystkim na **proaktywną profilaktykę** (kopie zapasowe, szkolenia pracowników, audyty bezpieczeństwa).
