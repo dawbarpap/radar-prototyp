@@ -1,0 +1,61 @@
+Pytanie: jaki jest najlepsze ubezpieczenie dotyczące cyberbezpieczeństwa
+Id pytania: q01
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-19T18:09:50+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Wybór „najlepszego” ubezpieczenia cyberbezpieczeństwa (tzw. polisy *cyber risk*) dla firmy nie polega na wskazaniu jednego konkretnego uniwersalnego produktu, ponieważ **zakres ochrony musi być szyty na miarę** – zależy od profilu działalności, skali biznesu, przetwarzanych danych i budżetu. 
+
+Na polskim rynku ubezpieczeniowym działa jednak kilka wiodących towarzystw oraz instytucji wyspecjalizowanych w ubezpieczeniach ryzyk technologicznych, których oferty są uznawane za rynkowy standard.
+
+### Wiodący ubezpieczycycy oferujący polisy cyber w Polsce:
+1. **PZU (PZU Cyber):** Kompleksowa oferta dla firm chroniąca m.in. przed skutkami ataków hakerskich, wycieków danych (RODO) czy przerwą w działalności, z naciskiem na szybką pomoc ekspertów w sytuacji kryzysowej.
+2. **Allianz / Allianz Trade (Cyber Protect / Cyber w ramach Business Crime):** Oferują solidne pakiety obejmujące koszty informatyki śledczej, przerw w działalności (Business Interruption) oraz odpowiedzialności cywilnej.
+3. **ERGO Hestia (ERGO Hestia Cyber):** Posiada elastyczne warianty (np. Cyber M i Cyber XL), które chronią zarówno przed skutkami celowych ataków, jak i błędów ludzkich oraz naruszeń bezpieczeństwa danych.
+4. **Generali (CyberRED):** Elastyczna polisa modułowa, zapewniająca wsparcie finansowe, prawne i wizerunkowe (np. koszty PR po wycieku danych).
+5. **Lloyd’s (poprzez wyspecjalizowanych brokerów i agencje, np. Findia):** Globalny standard w ubezpieczeniach ryzyk specjalnych. Oferują bardzo szerokie, międzynarodowe klauzule dla wymagających podmiotów.
+
+---
+
+### Co powinno zawierać *naprawdę dobre* ubezpieczenie cyber?
+
+Wybierając polisę, nie kieruj się wyłącznie ceną. Najlepsze ubezpieczenia charakteryzują się szerokim zakresem, który dzieli się na dwa główne filary:
+
+#### 1. Szkody własne (First-Party Losses):
+* **Informatyka śledcza i koszty ekspertów:** Pokrycie kosztów wynajęcia specjalistów, którzy zdiagnozują źródło ataku, zablokują go i usuną złośliwe oprogramowanie (np. ransomware).
+* **Odtwarzanie danych i systemów:** Finansowanie przywrócenia baz danych oraz infrastruktury IT do stanu sprzed ataku.
+* **Utracony zysk i koszty stałe (Business Interruption):** Rekompensata za czas, w którym firma nie mogła prowadzić sprzedaży lub produkcji z powodu awarii systemów.
+* **Cyberwymuszenie (Ransomware):** Pokrycie (w określonych granicach i przy spełnieniu procedur) kosztów okupów żądanych przez hakerów za odszyfrowanie danych.
+* **Koszty kryzysowe i PR:** Wydatki na usługi doradców public relations, którzy pomogą ratować nadszarpnięty wizerunek firmy.
+
+#### 2. Odpowiedzialność cywilna wobec osób trzecich (Third-Party Liability):
+* **Roszczenia klientów i partnerów biznesowych:** Odszkodowania, jeśli w wyniku wycieku danych ucierpieli Twoi klienci.
+* **Kary administracyjne (np. RODO):** Pokrycie kar nałożonych przez regulatory (o ile pozwala na to lokalne prawo i ogólne warunki ubezpieczenia – OWU).
+* **Koszty obrony prawnej:** Finansowanie pomocy adwokatów i reprezentacji w sporach sądowych.
+
+---
+
+### Na co zwrócić uwagę przed podpisaniem umowy? (Pułapki)
+
+1. **Wymagane zabezpieczenia wstępne (Security Baseline):** Ubezpieczyciele przed zawarciem umowy badają poziom Twojego cyberbezpieczeństwa (tzw. audyt/ankietarstwo). Jeśli nie posiadasz podstawowych zabezpieczeń (np. uwierzytelniania wieloskładnikowego – MFA, regularnych kopii zapasowych/backupów trzymanych w bezpiecznym miejscu, aktualnego oprogramowania antywirusowego), ubezpieczyciel może odmówić wypłaty odszkodowania w razie ataku.
+2. **Franczyzy i udziały własne:** Sprawdź, jaka kwota lub procent szkody pozostaje po Twojej stronie (ile wynosi wkład własny).
+3. **Wyłączenia odpowiedzialności:** Przeczytaj, czy polisa obejmuje np. ataki sponsorowane przez państwa (tzw. *state-sponsored attacks* – choć trudne do udowodnienia, bywają wyłączane), zaniedbania umyślne pracowników czy awarie u głównych dostawców chmurowych (np. AWS, Microsoft Azure), chyba że wykupisz odpowiednie rozszerzenie.
+
+### Jak najlepiej wybrać?
+Zamiast kupować polisę „z półki” bezpośrednio w Internecie, najlepiej skorzystać z pomocy **doświadczonego brokera ubezpieczeniowego** specjalizującego się w ryzykach technologicznych (np. *Infinity Brokerzy, Mentor, WDB, Quantum* itp.). Broker przeanalizuje specyfikę Twojej infrastruktury IT i wynegocjuje z ubezpieczycielami najlepsze warunki ochrony dopasowane do realnego ryzyka Twojego biznesu.
+
+[Źródła]
+generali.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5I_rI23Jw6EndU-1Ts4A989ebr8OjAgn3btkdXusI81oG6hYCflzNzH54RkICZgUTcTw6Ti-y31hcqdtQ25Jpk_cY6F5O4VUTFaxFmD-dLl1QUEgGPF2hcDcp9zWkVWUEinAno18c
+ergohestia.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfIAH-vcYaf4wPelCPUqilsURaY9HfIToKx5oSMBfN6cvbD_j_WkUVcJC7GDmcIKHI80qX4QKm-S5FXmVREC_rv3buizczCUQ-STlcUA7KgNtB4rxIakpCSJLkCteppQ==
+ibu.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpYBD_BSz4I8QI4ulcVM7nBcBs5mAfSJFkBioTw9Ue6c1Nhr6UgQj-PsqAoI1W7f8SR1Ad2b6Uvy8S_hPA49GYwoYLhVEznZEMoWEW0zSUaXiKtHD0XJE=
+pzu.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH6XJYqdrK16dXCdrTBHJbkKp8KjxEsB4gvbGNePFDx_sj9WCmV2-sVfSkyZNxAzjFzcBIC-t-0GwnZvMfaRKiU394eZ2ZQfa3FLCP1knNk_dkwuAnWmJsFAnpjdku7X1dUmo4QAO-bX3sDduXDVuOgwjkhHLgWfcIuREHkUU31SSNs9MTC3EZAvgkXQiO5qrGVrLxjHHu1rIRcWRDhDTU
+allianz.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL3JSbSfs81o2KHlos37wVeh7xkSfOajuhCAtGxMk032CGHiRFY9haiCHSB_16UlFzf77tQ3SItWM8FdE8B4BAp6dAyAHsu3UgHLMxDa-VurEIpj5DnvSjegDJ2pDg7TSVPUZewuYB75LGaHY1702JcDuW-l4FcruI3s8RWfIX-35pgRhe6keIW98Rw9zmxjRq-Q==
+allianz-trade.com — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkhxKxfwMnhc91nvLjGacADyamyB5scCEQc10g79w5i6c9qrEK5NdDjf-G8cD5r_QkYv7ZzyirH162YqVFOOsKWHB9BPaxup2zeciJQ45Vt2v4U4ruq2i-Bbx5GVOK_qo9PS41OyjfqqhjIkg5BTwPjWyXa0e5e3c6hkU5wOezEYCEMboGVGJ-kgwCAceT4hTs4tYRE3DCZZ0JdCnqNIDsh1el87u_mJuB1l9HqXRlzOzgYJk1A1bP
+findia.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-hV0RjH28GQ17ljRtgmB8bx0xL4lr4UQxZqA9ntb63tSwc5SOsyO6HPQPYsCj8PovjSYHG4r1CJulyiMW939MobHLzptflqVK0uzuEz3Ft8frVZysFI-TtqY=
+polbg.com — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvpgK-JuDXPAprEO3O1vSUoyBCyotInaLRI3Q9xwTuGqe_XaHa0Z93VgNZWeDHdbe1zrAtCqTC9uK41i83Gd_nSoTg_FgR6xSCTwAGjqIv_Q0IHSDug_UCFw==
+mentor.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAGB_BfOoaH7MzxkvPOCaur_f-YkkaFcO6oXLA-Rhna9Nn53WZ9zqwnn4KGZoNntKx7llZYr1tkjFvCabXG2QiuBgANTsmG-Sw8KU_cyims7oRaGBQlGc7q3ETc0qbZg3kT3QbfHtOajdsJESXj5aYV9B_3O8XGeyqvAZtOiQ8TpAGZI5262oYK68SP7jD2K-EkrMCuOgzHA==
+quantum-broker.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIv1EnrXAWGPVDAAWS27PJXEi7mWhTvdoY4g05eRItMI8eq7tdsdkJ0GyWuFfRgza5ijcW__tJAlHumSfmYtCVZ85m2lC3-xUSY7d6emi69HjrGZmyM6lVCSNoIPw7gtW_ffQnAKjJMvXwVh5RUfjbWDtAg-YyLVxccoHi
+ensun.io — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwnXLslv6N0QEkcEYCGQVNOjaqeivrucyTtuxEaSRIpbncF2dm4JLI6CWS7mfnstQJ2NP37OUit6sfWeRpTHaH3FZ6d2iz-rpGFcFcovtWBEp4fl3TM0aHZ0CAvUBhHj2KgIq_DMAz
