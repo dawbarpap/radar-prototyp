@@ -1,0 +1,44 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-20T06:13:45+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Na polskim rynku (oraz międzynarodowym) cybeubezpieczenie (często nazywane ubezpieczeniem *cyber risk* lub *cyber insurance*) oferuje szeroka gama instytucji finansowych. Ze względu na rosnącą złożoność zagrożeń, oferty te są stale rozbudowywane. 
+
+Główne podmioty oferujące cyberbezpieczenie to:
+
+### 1. Tradycyjne towarzystwa ubezpieczeniowe (zakłady ubezpieczeń)
+Większość wiodących ubezpieczycieli posiada w swojej ofercie dedykowane polisy dla firm (a czasem także dla klientów indywidualnych). Do najaktywniejszych na polskim rynku należą:
+*   **PZU** – oferuje ubezpieczenia chroniące przed skutkami cyberataków, często w pakiecie z wsparciem IT.
+*   **Ergo Hestia** – posiada rozwiązania dedykowane małym, średnim, jak i dużym przedsiębiorstwom.
+*   **Warta** – oferuje ubezpieczenia ryzyka cybernetycznego m.in. dla sektora MSP.
+*   **Axa Partners / Allianz / Generali** – międzynarodowe grupy ubezpieczeniowe posiadające globalne programy cyberbezpieczeństwa, dostosowane do lokalnych rynków (w tym polskiego).
+*   **AIG** – jeden z globalnych pionierów i liderów w ubezpieczeniach ryzyk cybernetycznych, obsługujący głównie średnie i duże korporacje.
+*   **Chubb** – kolejna międzynarodowa korporacja znana z zaawansowanych polis cybernetycznych i globalnej sieci ekspertów ds. likwidacji szkód.
+
+### 2. Brokerzy ubezpieczeniowi
+Brokerzy nie są bezpośrednimi ubezpieczycielami, ale **pośredniczą** w zawieraniu umów. Są kluczowi przy zakupie cyberubezpieczenia, ponieważ rynek ten jest skomplikowany, a polisy mocno się od siebie różnią. Brokerzy pomagają:
+*   Przeanalizować profil ryzyka firmy.
+*   Dobrać odpowiednią sumę gwarancyjną i zakres (np. czy obejmuje on kary RODO, okup za ransomware, utratę zysków).
+*   Negocjować warunki z różnymi towarzystwami ubezpieczeniowymi (np. Marsh, Aon, Willis Towers Watson, Brokers Union i wiele mniejszych, niezależnych firm brokerskich).
+
+### 3. Firmy technologiczne i operatorzy telekomunikacyjni we współpracy z ubezpieczycielami
+Coraz częściej ubezpieczenie cybernetyczne nie jest kupowane bezpośrednio w ubezpieczalni, lecz jako wartość dodana (add-on) lub element pakietu usług technologicznych:
+*   **Operatorzy telekomunikacyjni** (np. Orange, T-Mobile) – oferują swoim klientom biznesowym pakiety łączące zabezpieczenia sieciowe (zapory, antywirusy) z polisą cyberubezpieczeniową realizowaną we współpracy z partnerami ubezpieczeniowymi.
+*   **Dostawcy usług chmurowych i IT (MSP/MSSP)** – niektórzy integratorzy IT oferują umowy serwisowe SLA, które w razie awarii czy wycieku danych pokrywają część strat lub współpracują z ubezpieczycielem, by ułatwić klientowi uzyskanie odszkodowania.
+
+---
+
+### Co zazwyczaj obejmuje takie ubezpieczenie?
+Oferty poszczególnych podmiotów różnią się detalami, ale standardowa polisa cyberbezpieczenia chroni przed:
+1.  **Kosztami własnymi firmy:** np. odzyskiwanie utraconych danych, przywracanie systemów IT, koszty ekspertów ds. cyberbezpieczeństwa i informatyki śledczej, koszty PR (zarządzanie kryzysowe wizerunkiem).
+2.  **Odpowiedzialnością cywilną wobec osób trzecich:** roszczenia klientów lub kontrahentów, których dane wyciekły.
+3.  **Kosztem kar administracyjnych:** np. kary z tytułu RODO (tam, gdzie jest to dopuszczalne prawnie) lub PCI DSS.
+4.  **Utratą zysków (Business Interruption):** rekompensata za przestój w działalności biznesowej spowodowany atakiem (np. blokadą systemów przez ransomware).
+5.  **Szantażem cybernetycznym:** pokrycie kosztów okupów (choć tu polityka ubezpieczycieli bywa restrykcyjna i zależy od przepisów prawa oraz specyfiki umowy).
+
+Jeśli rozważasz takie ubezpieczenie dla swojej firmy, zazwyczaj pierwszym krokiem jest kontakt z **niezależnym brokerem ubezpieczeniowym** lub bezpośrednio z działem ubezpieczeń korporacyjnych w wybranym banku/towarzystwie ubezpieczeniowym. Ubezpieczyciele przed wydaniem polisy wymagają zazwyczaj wypełnienia szczegółowej ankiety bezpieczeństwa IT (audytu wstępnego).
