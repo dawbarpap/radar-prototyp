@@ -1,0 +1,38 @@
+Pytanie: jakie są skutki cyberataku na firmy
+Id pytania: q02
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-22T18:10:54+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cyberataki na firmy niosą za sobą bardzo poważne konsekwencje, które rzadko ograniczają się wyłącznie do chwilowego problemu z komputerem. Mogą one sparaliżować działalność przedsiębiorstwa, a w skrajnych przypadkach doprowadzić je do bankructwa. 
+
+Skutki cyberataku można podzielić na kilka głównych obszarów:
+
+### 1. Skutki finansowe
+* **Okup i koszty odzyskiwania danych (Ransomware):** Przestępcy często szyfrują dane firmy i żądają okupu (często w kryptowalutach). Nawet jeśli firma zapłaci, nie ma gwarancji, że odzyska dostęp do plików. Do tego dochodzą koszty wynajęcia specjalistów ds. cyberbezpieczeństwa do analizy i naprawy systemu.
+* **Straty z tytułu przestoju (Downtime):** Każda godzina, w której systemy nie działają, oznacza wymierne straty finansowe – brak możliwości sprzedaży, realizacji zamówień czy świadczenia usług.
+* **Kary finansowe i regulacyjne:** Jeśli w wyniku zaniedbań wyciekną dane osobowe klientów lub pracowników, firmie grożą ogromne kary na podstawie przepisów takich jak RODO (nawet do 20 mln euro lub 4% rocznego obrotu) oraz odszkodowania dla poszkodowanych osób.
+* **Koszty obsługi prawnej i kryzysowej:** Wynajęcie prawników, specjalistów od PR kryzysowego czy organizacja powiadomień dla klientów generują ogromne wydatki.
+
+### 2. Utrata lub kradzież danych
+* **Utrata własności intelektualnej:** Kradzież tajemnic handlowych, projektów, patentów, kodu źródłowego czy strategii biznesowych niszczy przewagę konkurencyjną firmy.
+* **Wyciek danych poufnych:** Upublicznienie lub przejęcie danych finansowych, umów z partnerami czy korespondencji biznesowej.
+* **Utrata danych klientów i pracowników:** Wyciek numerów PESEL, adresów, haseł, danych kart kredytowych itp., co wiąże się z odpowiedzialnością prawną i moralną.
+
+### 3. Skutki operacyjne
+* **Paraliż działalności:** Zablokowanie kluczowych systemów (np. ERP, CRM, systemów magazynowych czy linii produkcyjnych) uniemożliwia normalne funkcjonowanie biura, fabryki czy sklepu internetowego.
+* **Zakłócenie łańcucha dostaw:** Atak na jedną firmę może sparaliżować jej kontrahentów i partnerów biznesowych, co prowadzi do zerwania umów i kar umownych.
+
+### 4. Utrata wizerunku i zaufania (reputacja)
+* **Odpływ klientów:** Klienci tracą zaufanie do firmy, która nie potrafiła zabezpieczyć ich danych, i masowo przechodzą do konkurencji.
+* **Utrata zaufania inwestorów i partnerów biznesowych:** Spadek wartości rynkowej spółki (w przypadku firm giełdowych), zerwanie kontraktów przez partnerów obawiających się powiązania z nienależytym poziomem bezpieczeństwa.
+* **Negatywny rozgłos w mediach:** Nagłośnienie sprawy przez media uderza bezpośrednio w markę, budowaną często przez lata.
+
+### 5. Konsekwencje prawne i pracownicze
+* **Odpowiedzialność zarządu:** W niektórych przypadkach członkowie zarządu mogą ponieść odpowiedzialność prawną (cywilną lub karną) za niedopełnienie obowiązków w zakresie ochrony danych i cyberbezpieczeństwa.
+* **Spadek morale i produktywności pracowników:** Stres związany z atakiem, konieczność ręcznego wykonywania obowiązków czy utrata własnych danych pracowniczych negatywnie wpływają na atmosferę w zespole. Część pracowników może też zacząć obawiać się o stabilność miejsca pracy.
+
+Współczesne cyberataki to nie tylko pojedyncze incydenty hakerskie, ale często zorganizowana przestępczość nastawiona na maksymalny zysk. Dlatego inwestycja w profilaktykę (kopie zapasowe, szkolenia pracowników, audyty) jest zazwyczaj wielokrotnie tańsza niż usuwanie skutków udanego ataku.
