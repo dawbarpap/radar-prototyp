@@ -1,0 +1,40 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-22T12:12:46+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Na polskim rynku cybeubezpieczenia (ubezpieczenia ryzyka cybernetycznego) oferuje coraz więcej firm, dostosowując swoją ofertę zarówno do dużych korporacji, jak i małych oraz średnich przedsiębiorstw (MŚP), a nawet klientów indywidualnych. 
+
+Główne podmioty oferujące tego typu polisy to:
+
+### 1. Towarzystwa Ubezpieczeniowe (Ubezpieczyciele bezpośredni)
+Większość wiodących firm ubezpieczeniowych w Polsce posiada w swojej ofercie dedykowane produkty cybernetyczne. Do najaktywniejszych należą:
+*   **PZU** – oferuje ubezpieczenia cyberbezpieczeństwa m.in. dla firm z sektora MŚP oraz większych podmiotów, często w pakiecie z wsparciem IT.
+*   **Warta** – posiada w ofercie ubezpieczenia ryzyka cybernetycznego chroniące przed skutkami cyberataków, wycieków danych czy przerw w działalności.
+*   **Allianz** – globalny ubezpieczyciel z silną pozycją w segmencie ryzyk cybernetycznych, obsługujący zarówno średnie, jak i duże przedsiębiorstwa.
+*   **Ergo Hestia** – oferuje rozwiązania zabezpieczające firmy przed finansowymi skutkami incydentów bezpieczeństwa i odpowiedzialnością cywilną wobec osób trzecich.
+*   **Axa Partners / AXA XL** – specjalizują się w bardziej zaawansowanych produktach cyber for business, szczególnie dla średnich i dużych korporacji.
+*   **Generali** – również wprowadza do oferty rozwiązania chroniące przed cyberprzestępczością.
+*   **TUZ Ubezpieczenia** czy **InterRisk** – stopniowo wprowadzają ochronę cybernetyczną, często kierowaną do mniejszych firm i profesjonalistów.
+
+### 2. Wyspecjalizowani brokerzy ubezpieczeniowi
+Jeśli firma chce dobrać optymalną polisę, często korzysta z usług **brokerów ubezpieczeniowych** (np. Marsh, Aon, Willis Towers Watson, GrECo, Gallagher). Brokerzy nie są ubezpieczycielem, ale:
+*   Analizują profil ryzyka konkretnej firmy.
+*   Negocjują warunki i składki z wieloma towarzystwami jednocześnie.
+*   Pomagają dobrać polisę szytą na miarę (często standardowe ogólne warunki ubezpieczenia nie pokrywają wszystkich specyficznych ryzyk danej branży).
+
+### 3. Firmy technologiczne i operatorzy telekomunikacyjni (w formule partnerstwa)
+Często ubezpieczenie cybernetyczne nie jest kupowane bezpośrednio w agencji, ale jako dodatek do usług cyfrowych:
+*   **Operatorzy telekomunikacyjni** (np. Orange Polska, T-Mobile) – oferują swoim biznesowym klientom pakiety łączące zabezpieczenia techniczne (zapory, antywirusy) z polisą cyberubezpieczeniową realizowaną we współpracy z dużym ubezpieczycielem (np. PZU czy Warta).
+*   **Dostawcy oprogramowania i usług chmurowych** – niektórzy dostawcy ERP, hostingu czy cyberbezpieczeństwa (np. integrujący usługi typu SOC/SIEM) oferują w pakiecie lub jako opcję add-on ochronę ubezpieczeniową na wypadek, gdyby doszło do skutecznego ataku pomimo wdrożonych zabezpieczeń.
+
+### Co zazwyczaj obejmuje takie ubezpieczenie?
+Niezależnie od podmiotu, polisy cyberbezpieczeństwa najczęściej dzielą się na dwa główne obszary:
+1.  **Odpowiedzialność cywilna (OC):** koszty roszczeń klientów lub kontrahentów, których dane wyciekły, kary administracyjne (np. z RODO – o ile prawo na to pozwala w danym kraju), koszty obsługi prawnej.
+2.  **Koszty własne (pierwszego ryzyka):** koszty informatyków śledczych (incident response), okup w przypadku ransomware (jeśli jest legalny i ubezpieczyciel na to zezwala), koszty odzyskiwania danych, koszty powiadomienia klientów, a także rekompensata za utracony zysk w czasie, gdy biznes nie działał z powodu awarii systemu.
+
+*Wskazówka:* Zanim wybierzesz podmiot, ubezpieczyciele zazwyczaj wymagają tzw. **audytu cyberbezpieczeństwa** (wypełnienia szczegółowej ankiety). Posiadanie podstawowych zabezpieczeń (np. uwierzytelniania wieloskładnikowego – MFA, regularnych kopii zapasowych – backupów) jest często warunkiem koniecznym do zawarcia umowy i wypłaty odszkodowania.
