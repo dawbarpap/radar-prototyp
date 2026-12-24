@@ -1,0 +1,42 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-24T00:23:57+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cybeubezpieczenie (ubezpieczenie ryzyka cybernetycznego) jest w Polsce oferowane przez wiodące **towarzystwa ubezpieczeniowe**, często we współpracy z wyspecjalizowanymi partnerami technologiczno-audytorskimi. Ze względu na rosnącą złożoność zagrożeń, oferty te są skierowane głównie do firm (od małych po duże korporacje), ale na rynku pojawiają się też rozwiązania dla klientów indywidualnych.
+
+Oto główne podmioty i instytucje, u których można wykupić cyberubezpieczenie w Polsce:
+
+### 1. Wiodące Towarzystwa Ubezpieczeniowe (zakłady ubezpieczeń)
+Większość dużych ubezpieczycieli ma w swojej ofercie gotowe pakiety lub elastyczne polisy cybernetyczne dla przedsiębiorstw. Do najważniejszych należą:
+* **PZU** – oferuje kompleksowe ubezpieczenia m.in. dla małych, średnich i dużych przedsiębiorstw, często łącząc ochronę finansową z dostępem do pomocy informatycznej i prawnej w razie ataku.
+* **Allianz** – posiada w portfolio ubezpieczenia ryzyka cybernetycznego (często w ramach szerokich programów dla firm), chroniące przed skutkami wycieku danych czy przerw w działalności.
+* **Ergo Hestia** – oferuje dedykowane rozwiązania ubezpieczeniowe dla firm, zabezpieczające przed cyberprzestępczością, odpowiedzialnością cywilną za wyciek danych oraz kosztami ich odzyskiwania.
+* **Warta** – zapewnia ochronę w ramach ubezpieczeń mienia i odpowiedzialności cywilnej przedsiębiorców, w tym opcje rozszerzone o ryzyka cybernetyczne.
+* **Generali** – posiada produkty ubezpieczeniowe chroniące firmy przed skutkami naruszenia bezpieczeństwa IT i utraty danych.
+* **AIG** – globalny lider w ubezpieczeniach finansowych i specjalistycznych, oferujący w Polsce zaawansowane polisy cyber (CyberEdge) dedykowane zwłaszcza średnim i dużym podmiotom oraz korporacjom.
+* **Chubb** – kolejny międzynarodowy ubezpieczyciel wyspecjalizowany w skomplikowanych ryzykach gospodarczych, w tym w ubezpieczeniach cybernetycznych.
+
+### 2. Pośrednicy i Brokerzy Ubezpieczeniowi
+Ponieważ polisy cybernetyczne są skomplikowane i wymagają dokładnej ankietowej oceny ryzyka (audytu zabezpieczeń IT w firmie), bardzo często korzysta się z usług **brokerów ubezpieczeniowych** (np. Marsh, Aon, Willis Towers Watson, Brokers Union i inni). 
+Brokerzy nie sprzedają własnych ubezpieczeń, ale:
+* Analizują profil ryzyka konkretnej firmy.
+* Szukają najlepszej oferty wśród wielu towarzystw ubezpieczeniowych (również na rynku międzynarodowym, np. w Lloyd’s of London).
+* Pomagają w negocjowaniu warunków umowy oraz przy likwidacji szkody.
+
+### 3. Firmy technologiczne i telekomunikacyjne (partnerstwa)
+Często ubezpieczenie cybernetyczne nie jest kupowane bezpośrednio w sklepie ubezpieczeniowym, lecz jako dodatek do usług cyfrowych:
+* **Dostawcy chmury i operatorzy telekomunikacyjni** – niektórzy duzi gracze rynkowi (np. operatorzy komórkowi oferujący usługi dla firm czy dostawcy oprogramowania ERP/hostingowi) współpracują z ubezpieczycielami, oferując klientom ubezpieczenie cyber w pakiecie z zabezpieczeniami IT (np. firewallem, kopiami zapasowymi czy wsparciem SOC – Security Operations Center).
+
+---
+
+### Na co zwracają uwagę podmioty oferujące cyberubezpieczenie?
+Zanim ubezpieczyciel zgodzi się wystawić polisę, zazwyczaj wymaga **audytu bezpieczeństwa**. Podmioty oferujące te ubezpieczenia sprawdzają m.in.:
+* Czy firma stosuje uwierzytelnianie wieloskładnikowe (MFA)?
+* Jak często tworzone i testowane są kopie zapasowe (backupy) – zwłaszcza odizolowane (offline)?
+* Czy pracownicy przeszkolenie są z zakresu phishingu i cyberbezpieczeństwa?
+* Jakie oprogramowanie antywirusowe i systemy monitorujące (np. EDR) są używane.
