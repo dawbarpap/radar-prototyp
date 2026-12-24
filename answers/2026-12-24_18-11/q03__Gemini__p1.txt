@@ -1,0 +1,53 @@
+Pytanie: jak się ochronić przed cyberatakiem jako firma
+Id pytania: q03
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-24T18:11:00+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Ochrona firmy przed cyberatakiem wymaga podejścia wielowarstwowego (tzw. *defense-in-depth*), które obejmuje zarówno nowoczesne technologie, procedury wewnętrzne, jak i edukację pracowników. Ponieważ cyberprzestępcy stale modyfikują swoje metody, bezpieczeństwo powinno być procesem ciągłym.
+
+Oto najważniejsze filary, na których należy opuścić cyfrową odporność przedsiębiorstwa:
+
+---
+
+### 1. Bezpieczeństwo ludzi (najsłabsze ogniwo)
+Większość ataków (w tym ransomware i phishing) zaczyna się od błędu człowieka.
+* **Szkolenia pracowników:** Regularnie organizuj szkolenia z cyberbezpieczeństwa. Ucz pracowników, jak rozpoznawać podejrzane e-maile, wiadomości na komunikatorach czy próby podszywania się pod zarząd (tzw. *CEO fraud*).
+* **Testy phishingowe:** Przepuszczaj kontrolowane testy phishingu w firmie, aby sprawdzić, kto klika w niebezpieczne linki i wymaga dodatkowego wsparcia edukacyjnego.
+
+### 2. Dostęp i autoryzacja (Zasada „Zaufaj, ale zweryfikuj”)
+* **Uwierzytelnianie wieloskładnikowe (MFA / 2FA):** Wdróż MFA wszędzie, gdzie to możliwe – do poczty elektronicznej, systemów CRM, ERP, VPN oraz kont bankowych firmy. To jedna z najskuteczniejszych blokad przed przejęciem konta (nawet wyciek hasła często nie wystarczy hakerowi bez drugiego składnika).
+* **Zasada najmniejszego uprzywilejowania (Least Privilege):** Pracownicy powinni mieć dostęp tylko do takich zasobów i danych, które są im niezbędne do wykonywania obowiązków.
+* **Polityka silnych haseł:** Wprowadź wymóg stosowania złożonych haseł oraz korzystania z menedżerów haseł w firmie.
+
+### 3. Aktualizacje i ochrona infrastruktury
+* **Zarządzanie łatami (Patch Management):** Regularnie aktualizuj systemy operacyjne, oprogramowanie biurowe, przeglądarki oraz systemy CMS na stronach internetowych. Luki w oprogramowaniu to najczęstsza brama dla atakujących.
+* **Oprogramowanie antywirusowe / EDR:** Zrezygnuj z podstawowych antywirusów na rzecz nowoczesnych rozwiązań klasy **EDR** (Endpoint Detection and Response) lub **XDR**, które potrafią wykrywać podejrzane zachowania w czasie rzeczywistym i blokować ransomware.
+* **Bezpieczna sieć (Firewall i VPN):** Zabezpiecz sieć firmową za pomocą profesjonalnego firewalla. Jeśli pracownicy łączą się zdalnie, wymagaj korzystania z bezpiecznego tunelu VPN oraz szyfrowania dysków (np. BitLocker).
+
+### 4. Kopie zapasowe (Backup) – koło ratunkowe na wypadek ransomware
+W przypadku udanego ataku ransomware (zaszyfrowania danych) dobrze przygotowany backup to często jedyna deska ratunku, która chroni przed płaceniem okupu.
+* **Zasada 3-2-1-1:**
+  * **3** kopie danych (oryginał + 2 kopie),
+  * na **2** różnych nośnikach,
+  * z czego **1** kopia powinna znajdować się poza siedzibą firmy (np. w chmurze),
+  * a **1** kopia musi być **całkowicie odizolowana (offline / air-gapped)** – tak, aby haker po włamaniu do sieci nie mógł jej skasować.
+* **Regularne testy przywracania:** Robienie backupów to połowa sukcesu. Kluczowe jest regularne testowanie, czy dane da się faktycznie odtworzyć i w jakim czasie.
+
+### 5. Procedury i reagowanie na incydenty (Incident Response)
+* **Plan awaryjny:** Opracuj procedurę na wypadek ataku: kto podejmuje decyzje, kogo powiadomić (IT, zarząd, klientów, Urząd Ochrony Danych Osobowych – UODO, jeśli doszło do wycieku danych osobowych, oraz policję / CERT).
+* **Segmentacja sieci:** Podziel sieć firmową na mniejsze strefy. Jeśli haker zdobędzie dostęp do komputera księgowości, dzięki segmentacji nie uzyska automatycznie dostępu do serwera z bazą danych klientów.
+
+### 6. Bezpieczeństwo formalno-prawne
+* **Polityka czystego biurka i ekranu:** Wprowadź zasady blokowania komputera przy odchodzeniu od biurka oraz niszczenia dokumentów zawierających dane wrażliwe.
+* **Audyty bezpieczeństwa:** Raz na jakiś czas warto zlecić zewnętrznej firmie audyt bezpieczeństwa (w tym testy penetracyjne – tzw. *penetration testing*), aby wykryć słabe punkty w firmowej infrastrukturze, zanim zrobią to hakerzy.
+* **Zgodność z RODO:** Zadbaj o odpowiednie zabezpieczenie danych osobowych klientów i pracowników, co jest w Polsce wymogiem prawnym.
+
+### Od czego zacząć?
+Jeśli budżet firmy jest ograniczony, zacznij od **trzech kroków**:
+1. Włącz **MFA** na wszystkich kontach firmowych.
+2. Zrób bezpieczną, **izolowaną kopię zapasową** najważniejszych danych.
+3. Przeprowadź krótkie **szkolenie z phishingu** dla pracowników.
