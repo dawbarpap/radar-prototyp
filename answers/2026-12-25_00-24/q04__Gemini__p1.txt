@@ -1,0 +1,39 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-25T00:24:27+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Na polskim rynku cybeubezpieczenia (ubezpieczenia ryzyka cyfrowego / cyber risk) oferuje obecnie **wielosektorowa grupa podmiotów**. Z roku na rok oferta staje się szersza ze względu na rosnącą liczbę cyberataków oraz wdrażanie rygorystycznych unijnych przepisów (takich jak dyrektywa NIS2 czy rozporządzenie DORA). 
+
+Oto główne grupy podmiotów, u których można wykupić polisę cyberbezpieżeniową:
+
+### 1. Tradycyjne towarzystwa ubezpieczeniowe (zakłady ubezpieczeń)
+Większość wiodących ubezpieczycieli działa bezpośrednio lub poprzez sieć agentów i brokerów. W Polsce polisy cyber oferują m.in.:
+* **PZU** – jeden z liderów rynku, oferujący ubezpieczenia m.in. dla małych, średnich oraz dużych przedsiębiorstw.
+* **Ergo Hestia** – posiada w portfolio dedykowane rozwiązania chroniące przed skutkami cyberataków i wycieków danych.
+* **Warta** – oferuje ochronę dla firm (często w pakietach z ubezpieczeniami mienia lub OC działalności).
+* **Axa Partners / Allianz / Generali** – międzynarodowe grupy ubezpieczeniowe z bardzo silnym zapleczem reasekuracyjnym, co pozwala im ubezpieczać duże ryzyka korporacyjne.
+* **Towarzystwa specjalistyczne**, takie jak np. **Chubb** czy **AIG**, które są globalnymi liderami w segmencie ubezpieczeń ryzyk cybernetycznych i oferują polisy dla dużych korporacji oraz instytucji finansowych.
+
+### 2. Brokerzy ubezpieczeniowi
+Brokerzy nie są ubezpieczycielami (nie sprzedają własnych polis), ale są kluczowymi podmiotami na rynku. Działają w imieniu i na rzecz klienta (przedsiebiorstwa). 
+* Pomagają zdiagnozować ryzyka w firmie, przygotowują zapytania ofertowe do wielu towarzystw, negocjują warunki oraz pomagają w likwidacji szkód. 
+* Najwięksi globalni i krajowi brokerzy (np. **Marsh, Aon, Willis Towers Watson (WTW), Gallagher, Leader Ubezpieczenia** czy polscy brokerzy korporacyjni) mają wyspecjalizowane zespoły zajmujące się wyłącznie cyberbezpieczeństwem.
+
+### 3. Firmy technologiczne, dostawcy usług IT i operatorzy telekomunikacyjni
+W ostatnich latach zaciera się granica między czystym ubezpieczeniem a usługą IT. Coraz częściej cybeubezpieczenie (lub polisa dodana jako benefit/dodatek) jest oferowane we współpracy z:
+* **Dostawcami chmurowymi i integratorami IT** – którzy sprzedają pakiety łączące oprogramowanie bezpieczeństwa (np. antywirusy, firewalle, systemy备份) z polisą ubezpieczeniową pokrywającą np. koszty okupów (ransomware) czy przestoju.
+* **Operatorami telekomunikacyjnymi** (np. Orange, T-Mobile) – oferującymi mniejszym firmom pakiety cyberbezpieczeństwa, w które wbudowana jest ochrona ubezpieczeniowa realizowana we współpracy z tradycyjnymi ubezpieczycielami.
+
+---
+
+### Na co zwracają uwagę te podmioty przed podpisaniem umowy?
+Zanim podmiot ubezpieczeniowy zgodzi się wystawić polisę cyberbezpieczeństwa, niemal zawsze wymaga **audytu bezpieczeństwa (ankiet hazardowych)**. Firmy muszą wykazać, że stosują podstawowe standardy higieny cyfrowej, takie jak:
+* uwierzytelnianie wieloskładnikowe (MFA) dla poczty i dostępu do systemów,
+* regularne i bezpiecznie przechowywane kopie zapasowe (backupy, najlepiej w modelu offline/niezależnym),
+* procedury zarządzania aktualizacjami oprogramowania,
+* szkolenia z cyberbezpieczeństwa dla pracowników.
