@@ -1,0 +1,56 @@
+Pytanie: jak się ochronić przed cyberatakiem jako firma
+Id pytania: q03
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-25T12:13:24+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Ochrona firmy przed cyberatakiem wymaga podejścia wielowarstwowego (tzw. strategii obrony w głąb). Cyberprzestępcy najczęściej atakują najsłabsze ogniwo, którym często jest człowiek lub nieaktualizowane oprogramowanie. 
+
+Oto najważniejsze filary, na których powinna opierać się cyberbezpieczeństwo w każdym przedsiębiorstwie:
+
+---
+
+### 1. Bezpieczeństwo ludzi (Człowiek to pierwsza linia obrony)
+Większość ataków (np. phishing) zaczyna się od błędu pracownika.
+* **Szkolenia z cyberbezpieczeństwa:** Regularnie (np. co kwartał) edukuj pracowników, jak rozpoznawać podejrzane e-maile, fałszywe strony logowania czy próby socjotechniki (np. podszywanie się pod zarząd lub kontrahentów).
+* **Testy phishingowe:** Przeprowadzaj kontrolowane, wewnętrzne testy – wysyłaj pracownikom fałszywe maile phishingowe, aby sprawdzić, kto potrzebuje dodatkowego szkolenia.
+* **Zasada ograniczonego zaufania (Zero Trust):** Ucz pracowników, aby zawsze weryfikowali nietypowe prośby (np. nagła zmiana numeru konta do przelewu przez dostawcę – wymagaj potwierdzenia telefonicznego).
+
+### 2. Dostęp i uwierzytelnianie
+Przejęcie konta pracownika to najprostsza droga do wnętrza firmy.
+* **Uwierzytelnianie wieloskładnikowe (MFA / 2FA):** Wdróż MFA wszędzie, gdzie to możliwe – do poczty e-mail, systemów ERP, CRM, VPN i dostępu do komputera. Hasło można ukraść, ale dodatkowy kod z aplikacji (np. Google Authenticator) lub klucza sprzętowego skutecznie blokuje hakerów.
+* **Silne polityki haseł:** Wymagaj stosowania długich, unikalnych haseł i zakaż ich ponownego używania w różnych serwisach.
+* **Zarządzanie uprawnieniami:** Stosuj *zasadę najmniejszego uprzywilejowania* – pracownik powinien mieć dostęp tylko do takich zasobów, jakie są mu niezbędne do wykonywania obowiązków.
+
+### 3. Aktualizacje i zarządzanie oprogramowaniem
+Hakerzy wykorzystują znane luki w starych wersjach systemów.
+* **Automatyczne aktualizacje:** Systemy operacyjne, przeglądarki, pakiety biurowe i wtyczki muszą być aktualizowane na bieżąco.
+* **Zarządzanie łatami (Patch Management):** Szczególnie pilnie należy aktualizować oprogramowanie sieciowe (firewalle, routery) oraz serwery.
+* **Wycofywanie starego sprzętu/softu:** Jeśli producent przestał wspierać dany system (np. stare wersje Windowsa bez wsparcia), należy go jak najszybciej wymienić.
+
+### 4. Ochrona danych i kopie zapasowe (Backup)
+To Twoje koło ratunkowe w razie ataku ransomware (szyfrowania danych dla okupu).
+* **Zasada 3-2-1 kopii zapasowych:**
+  * **3** kopie danych (oryginał + 2 kopie),
+  * na **2** różnych nośnikach (np. dysk sieciowy i chmura),
+  * w tym **1** kopia całkowicie odizolowana od sieci (tzw. *air-gapped backup* lub kopia offline), do której haker nie ma dostępu po włamaniu do firmy.
+* **Regularne testy przywracania:** Zrobienie backupu to połowa sukcesu – kluczowe jest regularne sprawdzanie, czy dane da się faktycznie odtworzyć i w jakim czasie.
+
+### 5. Bezpieczeństwo sieci i urządzeń
+* **Segmentacja sieci:** Podziel sieć firmową na strefy. Jeśli haker wejdzie przez komputer sekretariatu, nie powinien mieć od razu dostępu do serwera z bazą finansową firmy.
+* **Profesjonalny firewall i VPN:** Zabezpiecz sieć firmową za pomocą dobrej klasy zapory sieciowej. Jeśli pracownicy łączą się zdalnie, wymuś korzystanie z szyfrowanego połączenia VPN.
+* **Oprogramowanie antywirusowe / EDR:** Zwykły antywirus to dziś za mało. Zainwestuj w rozwiązania klasy **EDR** (Endpoint Detection and Response) lub **XDR**, które monitorują zachowanie procesów w czasie rzeczywistym i potrafią automatycznie zablokować podejrzaną aktywność (np. masowe szyfrowanie plików).
+
+### 6. Procedura na wypadek ataku (Incident Response Plan)
+Zadaj sobie pytanie: *co zrobimy, jeśli jutro rano wszystkie komputery zostaną zablokowane?*
+* **Plan awaryjny:** Spisz jasne procedury: kto podejmuje decyzję o odcięciu sieci, kogo powiadomić (zarząd, klienci, UODO w przypadku wycieku danych osobowych, policja/CERT), kto odpowiada za kontakt z media/klientami.
+* **Znajomość kontaktów:** Miej pod ręką (w wersji papierowej!) numery do firmy obsługującej IT, specjalistów ds. cyberbezpieczeństwa oraz odpowiednich instytucji (np. CERT Polska).
+
+### Podsumowanie – od czego zacząć?
+Jeśli budżet lub zasoby są ograniczone, zacznij od trzech kroków:
+1. Włącz **MFA** na poczcie i kontach firmowych.
+2. Zrób **bezpieczny backup offline**, którego nie da się łatwo skasować.
+3. Przeprowadź **podstawowe szkolenie z phishingu** dla pracowników.
