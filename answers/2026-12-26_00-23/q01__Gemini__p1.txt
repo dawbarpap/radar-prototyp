@@ -1,0 +1,61 @@
+Pytanie: jaki jest najlepsze ubezpieczenie dotyczące cyberbezpieczeństwa
+Id pytania: q01
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-26T00:23:51+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Nie istnieje jedno, uniwersalne „najlepsze” ubezpieczenie cyberbezpieczeństwa (tzw. polisa *cyber risk*), ponieważ **najlepsza oferta to taka, która jest idealnie dopasowana do profilu ryzyka, branży i budżetu konkretnej firmy** (lub osoby prywatnej). 
+
+Rynek ubezpieczeń tego typu dynamicznie się rozwija. W Polsce dedykowane pakiety posiadają najwięksi ubezpieczyciele oraz międzynarodowi gracze. Do najpopularniejszych i najwyżej ocenianych należą m.in.:
+
+1. **PZU (PZU Cyber)** – kompleksowe ubezpieczenie chroniące m.in. przed skutkami ataków hakerskich, wycieków danych oraz naruszeń przepisów RODO (w tym pokrycie kar administracyjnych, o ile pozwala na to prawo).
+2. **Ergo Hestia (ERGO Hestia Cyber / warianty Cyber M i Cyber XL)** – oferta elastyczna, dopasowana do skali działalności; warianty rozbudowane chronią m.in. przed błędami ludzkimi, atakami *ransomware* oraz przestojami w biznesie.
+3. **Allianz (Cyber Protect)** – polisa skupiona na technologiach cyfrowych i ochronie danych, oferująca m.in. dostęp do międzynarodowych ekspertów informatyki śledczej oraz obsługę komunikacji kryzysowej.
+4. **Generali (CyberRED)** – modułowe ubezpieczenie dla firm, obejmujące m.in. koszty przestoju po phishingu, wsparcie prawne i wizerunkowe oraz pomoc specjalistów.
+5. **Lloyd’s (np. poprzez wyspecjalizowanych brokerów i agencje, takie jak Findia)** – światowy lider ryzyk specjalistycznych, oferujący tzw. złoty standard dla najbardziej wymagających podmiotów (szerokie klauzule *First-party* i *Third-party losses*).
+
+---
+
+### Na co zwrócić uwagę, szukając „najlepszej” polisy?
+
+Wybierając ubezpieczenie cybernetyczne, nie należy kierować się wyłącznie ceną. Kluczowy jest **zakres ochrony**. Dobra polisa powinna pokrywać trzy główne obszary:
+
+1. **Szkody własne (First-party losses):**
+   * Koszty **informatyki śledczej** (ustalenie źródła i skali ataku).
+   * Koszty **przywrócenia danych i systemów** do stanu sprzed ataku.
+   * Pokrycie **strat z tytułu przerwy w działalności** (utracone zyski i stałe koszty firmy podczas przestoju, np. przy ataku *ransomware*).
+   * Koszty ewentualnego okupu (*cyber extortion* – jeśli polisa i prawo na to pozwalają).
+
+2. **Odpowiedzialność cywilna wobec osób trzecich (Third-party losses):**
+   * Roszczenia klientów lub kontrahentów, których dane wyciekły.
+   * Koszty obsługi prawnej i obrony przed sądami.
+   * Pokrycie kar administracyjnych (np. z tytułu RODO – w granicach dozwolonych prawem).
+
+3. **Zarządzanie kryzysowe i wizerunkowe:**
+   * Finansowanie usług agencji PR, które pomogą opanować kryzys wizerunkowy w mediach.
+   * Koszty powiadomienia osób, których dane zostały skompromitowane (notyfikacje).
+
+---
+
+### Warunek konieczny: Audyt bezpieczeństwa
+Ubezpieczyciele rzadko sprzedają polisy „w ciemno”. Przed podpisaniem umowy **wymagają spełnienia minimalnych standardów bezpieczeństwa** (tzw. *security baseline*). Firma musi wykazać, że posiada m.in.:
+* Regularnie aktualizowane kopie zapasowe (backupy), w tym przynajmniej jedną kopię trzymaną offline / poza siecią.
+* Uwierzytelnianie wieloskładnikowe (MFA) dla dostępu do poczty, sieci VPN i systemów wrażliwych.
+* Aktywne oprogramowanie antywirusowe / EDR oraz procedury zarządzania aktualizacjami.
+
+### Podsumowanie – od czego zacząć?
+Najlepszym rozwiązaniem dla przedsiębiorstwa jest skorzystanie z pomocy **doświadczonego brokera ubezpieczeniowego**, który specjalizuje się w ryzykach technologicznych (cyfrowych). Broker bezpłatnie przeanalizuje profil działalności firmy, porówna oferty wyżej wymienionych towarzystw i pomoże wynegocjować polisę skrojoną pod realne zagrożenia danej branży.
+
+[Źródła]
+generali.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe-T8CoZwmHpNHO4Wi6o9rpjgwgcHhtdcte7gNWJ8ybetOQbX9ZjaftZbTZ9DhFjhB_-bSwcy5V84W1j0qe6ocGpa_TRlBIwX5yPtY5YKlb0ZNH-C34zSDqGJ3d4-EIX8sGxsFhbgF
+greco.services — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRU4-9AseoUlMHD1-LvQAFzyNL2hA-dH9LboeGCY9YdFilEkyShms2DGt9fzVJK-2hX-UQba7_qvvbUTcbwWF4Ov3_AdeM9Tp5lXSq4EMHqfY2LWoZ9Jg5tzHk74qXeWhxkKCTBv2nr98sj7Y=
+pzu.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFfxVr5UmLAG1iQojdH2kV41iSKemybQAb1_kJmsmuv7jlkEmdr563W4YpHktdHNp77gVWNYvfq_Fnl8MTzHD2RL5gt-FGIQvC3_YwCbcqxc7D7CFonY18mHPFTWl1Tu8IbJebmUatQSM7hYYPV2mG2sSl8SMWoH9ORq_jJC-JEgl_rylQDODriVklD3TL3DYcabXZ-9HkTNBxVOKHYChl
+allianz.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7zoDsEiYowh5JCagLz3urHy0xTsYthvIK_SmsirFRyYDN5ALSl2Y8680vBikgnpakviqftOy-g5mTd2BhL5M9drCqFoLXpYWlXrcPAqBYGHosFGqQZebauRugzj1TXqU3AbjxtY9BgONviFuja45OmdUoPyCtUg8qe30hMxwoLQxOXbFXafSNVQd0wAPYPst9XA==
+ergohestia.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHFqGZ9HYclPVT8tqKXbLqVKo54OyKCyFYP3wdJ7JImgpE5O6ITCWZsUMPGgMwKEnUHj34TcJZ9t0iL_AttArNPrSQ8yMIgTziBg68AicJHCjytrjDJ9kpCMs1_G3pDQ==
+findia.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5akvk_0_B-BPcMwqq03DNd8cxvEX9yP-RcE8s7Uo2ZlW4C0fxn1lK5bZYX9wfLBpVDaYaWS0V8PwyOCKVkYkqN4yXGDV_5Nh09_F6kLtSB8jnzQLSX9WqxSE=
+lendy.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUbT609mFhRnHDEReNnXTdHtr_Uv_z4h68qGW6JgBYm5QgI7WOfWof33dw7m7-tdnc33gx9dSYGv96zi0mRvGI6ojJsjxmLQjCEIjwZIFICfD0akCE0nS7sF0s-R2K
+insurancebusinessmag.com — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzsKZS7LbDUvAXjDWBg2v0IuewaYPhtK_gMgCC88IaHxZKi7yrw3xqTESb9uCNGBcln6HiMNIpL6tD8pP2ppbt9tGPTIu8JTK6kDrbbk0Wq_kakc5fBsVIdK1NAOo8l9VrnjJ9dhA5y0raSzWvbQOWWMdz6uLGsVcqWNAJeq1ZEpBoYGbsCTMPCjYHNfcQkU8jQp1xr2o5w3Q2dI0BExcOoYWF_IuXARRBaXbtFig=
+ibu.pl — https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH3Ht_F9vly0T53QYBOcTH4WRi1GatWSRoLezUOkGF67Q6XtmB1L3HYKAMdGHCOv-_t9HKg-w_aN-PQvNl2aumI7TFgSjElnM0O6LnfSros5mwqQhknxg=
