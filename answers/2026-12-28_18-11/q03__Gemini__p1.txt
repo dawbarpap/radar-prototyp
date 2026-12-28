@@ -1,0 +1,60 @@
+Pytanie: jak się ochronić przed cyberatakiem jako firma
+Id pytania: q03
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-28T18:11:02+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Ochrona firmy przed cyberatakiem wymaga podejścia wielowarstwowego (tzw. strategii obrony w głąb). Współczesne zagrożenia dotykają zarówno małych, jak i dużych przedsiębiorstw, dlatego bezpieczeństwo powinno obejmować technologię, procedury oraz ludzi. 
+
+Oto kluczowe filary, które pozwolą skutecznie zabezpieczyć Twoją firmę:
+
+---
+
+### 1. Bezpieczeństwo ludzi (najsłabsze ogniwo)
+Większość ataków (w tym phishing i ransomware) zaczyna się od błędu pracownika.
+* **Szkolenia z cyberbezpieczeństwa:** Regularnie (np. co kwartał) uświadamiaj pracowników, jak rozpoznawać podejrzane maile, telefony (vishing) czy wiadomości w komunikatorach.
+* **Testy phishingowe:** Przeprowadzaj kontrolowane, próbne ataki phishingowe, aby sprawdzić,, kto w firmie potrzebuje dodatkowego wsparcia edukacyjnego.
+* **Zasada ograniczonego zaufania (Zero Trust):** Ucz pracowników, aby nigdy nie podawali haseł, nie instalowali nieznanego oprogramowania i weryfikowali nietypowe prośby o przelewy czy dane (np. potwierdzając je telefonicznie inną kanale).
+
+### 2. Higiena haseł i uwierzytelnianie
+Słabe lub wielokrotnie używane to najprostsza droga dla hakerów do wnętrza firmy.
+* **Wieloskładnikowe uwierzytelnianie (MFA / 2FA):** Wdróż MFA **wszędzie**, gdzie to możliwe – do poczty e-mail, systemu CRM, dostępu do VPN i kont bankowych. To najważniejsza blokada przed przejęciem konta (nawet wyciek hasła nic hakerowi nie da bez drugiego składnika, np. kodu z aplikacji).
+* **Menedżerowie haseł:** Zachęcaj (lub zobowiązuj) pracowników do używania menedżerów haseł i tworzenia unikalnych, silnych kombinacji dla każdego serwisu.
+
+### 3. Aktualizacje i ochrona techniczna
+Hakerzy najczęściej wykorzystują znane luki w oprogramowaniu, na które dawno zostały wydane łaty.
+* **Zarządzanie aktualizacjami (Patch Management):** Systemy operacyjne, przeglądarki, pakiety biurowe i oprogramowanie serwerowe muszą być aktualizowane na bieżąco. Najlepiej zautomatyzować ten proces.
+* **Nowoczesny antywirus / EDR:** Zwykły program antywirusowy to dziś za mało. Zainwestuj w rozwiązania klasy **EDR** (Endpoint Detection and Response) lub **XDR**, które monitorują zachowanie systemów w czasie rzeczywistym i potrafią zatrzymać zaawansowane ataki (np. ransomware) zanim zaszyfrują dyski.
+* **Bezpieczna sieć (VPN i zapory):** Zabezpiecz sieć firmową za pomocą firewalla. Pracownicy łączący się zdalnie powinni korzystać z bezpiecznych tuneli VPN.
+
+### 4. Kopie zapasowe (Backup) – Twoja deska ratunku
+Jeśli dojdzie do ataku ransomware (zaszyfrowania danych z żądaniem okupu), dobrze zrobiony backup to jedyna rzecz, która chroni firmę przed bankructwem.
+* **Zasada 3-2-1:** 
+  * Miej co **3** kopie swoich danych,
+  * na **2** różnych nośnikach (np. dysk sieciowy + chmura),
+  * w tym **1** kopia całkowicie odizolowana od bieżącej sieci firmowej (tzw. *air-gapped* lub offline).
+* **Regularne testy przywracania:** Zrobienie backupu to połowa sukcesu. Musisz regularnie (np. raz w miesiącu) testować, czy dane da się faktycznie odtworzyć i ile to zajmuje czasu.
+
+### 5. Kontrola dostępu i uprawnień
+Nie każdy w firmie musi mieć dostęp do wszystkiego.
+* **Zasada najmniejszego uprzywilejowania (Least Privilege):** Pracownicy powinni mieć dostęp wyłącznie do takich zasobów, które są im niezbędne do wykonywania ich obowiązków (np. księgowość nie musi mieć dostępu do kodu źródłowego, a marketing do finansów).
+* **Szybkie blokowanie dostępu:** Opracuj procedurę natychmiastowego odebrania dostępów (wyłączenia kont) w przypadku zwolnienia pracownika lub odejścia z firmy.
+
+### 6. Bezpieczeństwo urządzeń mobilnych (MDM)
+Smartfony i laptopy często krążą między domem a biurem i są łatwe do zgubienia.
+* Wdróż systemy **MDM (Mobile Device Management)**, które pozwalają na zdalne zlokalizowanie, zablokowanie lub wyczyszczenie danych z firmowego laptopa czy telefonu w razie jego kradzieży.
+* Wymagaj szyfrowania dysków w komputerach firmowych (np. BitLocker w Windows, FileVault w macOS).
+
+### 7. Plan reagowania na incydenty (Incident Response Plan)
+Lepiej być przygotowanym na najgorsze, niż improwizować w kryzysie.
+* Opracuj prosty dokument: **co robić, gdy dojdzie do ataku** (kogo powiadomić wewnątrz firmy, do jakiej firmy informatycznej zadzwonić, kiedy odłączyć komputer od sieci).
+* Pamiętaj o aspektach prawnych: jeśli wyciekną dane osobowe (RODO), w określonych sytuacjach masz tylko **72 godziny** na zgłoszenie incydentu do Urzędu Ochrony Danych Osobowych (UODO).
+
+### Od czego zacząć? (Kroki priorytetowe):
+1. Włącz **MFA** na poczcie i kontach krytycznych.
+2. Zrób **bezpieczną, odizolowaną kopię zapasową**.
+3. Zaktualizuj systemy i oprogramowanie.
+4. Przeszkol pracowników z phishingu.
