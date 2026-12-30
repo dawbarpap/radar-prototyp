@@ -1,0 +1,41 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-30T18:10:55+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Rynek ubezpieczeń cybernetycznych (ang. *cyber insurance*) w Polsce dynamicznie się rozwija. Polisy tego typu oferuje większość wiodących towarzystw ubezpieczeniowych, często we współpracy z wyspecjalizowanymi partnerami technologiczno-audytorskimi (ponieważ ocena ryzyka cybernetycznego wymaga specjalistycznej wiedzy IT).
+
+Oto główne podmioty i grupy podmiotów, u których można wykupić cyberubezpieczenie:
+
+### 1. Tradycyjne Towarzystwa Ubezpieczeniowe (TU)
+Większość dużych ubezpieczycieli działa zarówno w segmencie małych i średnich firm (SSE/SME), jak i dużych korporacji. Wśród nich znajdują się m.in.:
+* **PZU** – oferuje ubezpieczenia cyberbezpieczeństwa (np. dla firm z sektora MŚP oraz większych podmiotów), często łącząc je z pakietami wsparcia IT i assistance prawnego.
+* **Ergo Hestia** – posiada w ofercie rozwiązania dedykowane ochronie danych i ryzykcy cyfrowym (często w ramach ubezpieczeń odpowiedzialności cywilnej lub dedykowanych produktów dla biznesu).
+* **Warta** – oferuje ubezpieczenia dla firm chroniące przed skutkami cyberataków, wycieków danych czy przerwania działalności.
+* **Axa Partners / Allianz / Generali** – międzynarodowe grupy ubezpieczeniowe obecne w Polsce, które posiadają w globalnym portfelu zaawansowane produkty cybernetyczne i coraz śmielej wdrażają je na rynku lokalnym.
+* **Towarzystwa specjalizujące się w ubezpieczeniach korporacyjnych** (np. **AIG**, **Chubb**) – są pionierami w tej dziedzinie i obsługują głównie duże przedsiębiorstwa, korporacje, szpitale czy instytucje finansowe, oferując bardzo wysokie sumy gwarancyjne i szyte na miarę umowy.
+
+### 2. Brokerzy ubezpieczeniowi
+Jeśli chodzi o zakup cyberubezpieczenia, bardzo często korzysta się z usług **brokerów ubezpieczeniowych** (np. Marsh, Aon, Willis Towers Watson, Brokers Union i inni). 
+* Brokerzy nie są ubezpieczycielem samym w sobie, ale reprezentują klienta.
+* Pomagają zdefiniować ryzyko w danej organizacji, przygotować tzw. *cyber risk assessment* (ankietę bezpieczeństwa IT, bez której ubezpieczyciel nie wyceni polisy) oraz negocjują warunki i składkę z wieloma różnymi towarzystwami ubezpieczeniowymi jednocześnie.
+
+### 3. Firmy technologiczne i telekomunikacyjne (partnerstwa)
+Często ubezpieczenie cybernetyczne nie jest kupowane bezpośrednio w urzędzie ubezpieczeniowym, lecz jako **dodatek (add-on) do usług telekomunikacyjnych, hostingowych lub chmurowych**. 
+* Przykładowo, niektórzy operatorzy komórkowi dla firm, dostawcy internetu czy dostawcy oprogramowania ERP/księgowego oferują w pakiecie lub jako opcję ubezpieczenie od cyberprzestępczości (np. phishing, kradzież tożsamości, ransomeware), współpracując w tle z klasycznym ubezpieczycielem.
+
+---
+
+### Co zazwyczaj obejmuje takie ubezpieczenie?
+Oferty poszczególnych podmiotów mogą się różnić, ale standardowa polisa cyberbezpieczeństwa chroni przed:
+1. **Kosztem reakcji na incydent:** usługi informatyków śledczych (forensics), przywracanie danych, usuwanie złośliwego oprogramowania.
+2. **Odpowiedzialnością cywilną:** roszczenia klientów lub kontrahentów, których dane wyciekły (np. kary od UODO, koszty powiadomień osób poszkodowanych).
+3. **Przerwą w działalności:** rekompensata utraconego zysku i stałych kosztów firmy w czasie, gdy systemy nie działały.
+4. **Szantażem cyfrowym (Ransomware):** koszty negocjacji z hakerami oraz (tam, gdzie jest to legalne i dozwolone polisą) zwrot okupu.
+5. **Kosztem kryzysu PR:** działania agencji public relations mające na celu odbudowę wizerunku firmy po ataku.
+
+*Uwaga: Aby w ogóle uzyskać ofertę ubezpieczenia cybernetycznego, podmiot ubiegający się o polisę musi spełnić określone standardy bezpieczeństwa (np. posiadanie aktualnych kopii zapasowych typu offline/immutable, uwierzytelnianie wieloskładnikowe – MFA, polityka haseł, aktualne oprogramowanie antywirusowe).*
