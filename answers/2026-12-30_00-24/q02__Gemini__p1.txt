@@ -1,0 +1,48 @@
+Pytanie: jakie są skutki cyberataku na firmy
+Id pytania: q02
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2026-12-30T00:24:04+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cyberatak na firmę może mieć katastrofalne skutki, które wykraczają daleko poza chwilową przerwę w działaniu strony internetowej czy komputera. Konsekwencje te można podzielić na kilka głównych kategorii:
+
+### 1. Straty finansowe
+To zazwyczaj najbardziej dotkliwy i natychmiastowy skutek dla przedsiębiorstwa. Na koszty finansowe składają się:
+* **Okup (ransomware):** Żądania okupu w zamian za odzyskanie dostępu do zasobów (choć płacenie go nie gwarantuje odzyskania danych).
+* **Koszty przestoju i utraconych przychodów:** Wstrzymanie produkcji, brak możliwości sprzedaży produktów lub usług (np. zablokowany sklep internetowy).
+* **Koszty odzyskiwania danych i naprawy systemów:** Wynagrodzenie dla zewnętrznych specjalistów ds. cyberbezpieczeństwa, informatyków śledczych oraz zakup nowego sprzętu czy oprogramowania.
+* **Kary finansowe:** Dotkliwe grzywny nakładane przez organy nadzorcze (np. w UE z tytułu naruszenia przepisów RODO) za niedostateczną ochronę danych klientów.
+* **Koszty prawne i odszkodowania:** Pozwy od klientów, partnerów biznesowych lub akcjonariuszy, których dane lub interesy ucierpiały.
+
+### 2. Utrata lub kradzież poufnych danych
+W wyniku ataku hakerzy mogą uzyskać dostęp do:
+* Danych osobowych klientów i pracowników (np. numery PESEL, adresy, dane kart kredytowych).
+* Tajemnic handlowych, własności intelektualnej, projektów produktów czy strategii marketingowych.
+* Dokumentacji finansowej i prawno-podatkowej.
+* Przejęte dane mogą zostać opublikowane w darknecie, sprzedane konkurencji lub wykorzystane do oszustw (np. kradzieży tożsamości).
+
+### 3. Paraliż operacyjny (przestoje w działalności)
+Systemy IT są dziś krwioobiegiem większości firm. Ich zablokowanie lub zniszczenie prowadzi do:
+* Niemożności realizacji zamówień i obsługi klientów.
+* Wstrzymania pracy linii produkcyjnych (w przypadku ataków na systemy OT/ICS w przemyśle).
+* Chaosu w komunikacji wewnętrznej i zewnętrznej (np. zablokowana poczta e-mail).
+
+### 4. Utrata reputacji i zaufania
+Zaufanie buduje się latami, a można je stracić w kilka minut. Informacja o udanym cyberataku i wycieku danych klientów natychmiast trafia do mediów. Skutkuje to:
+* Odjściem klientów do konkurencji, którzy obawiają się o bezpieczeństwo swoich danych.
+* Utratą wiarygodności w oczach inwestorów, partnerów biznesowych i dostawców.
+* Negatywnym wizerunkiem w mediach tradycyjnych i społecznościowych, co drastycznie obniża wartość rynkową firmy.
+
+### 5. Konsekwencje prawne i regulacyjne
+Firma, która padła ofiarą ataku, musi zmierzyć się z szeregiem obowiązków prawnych. Należy do nich m.in. zgłoszenie incydentu odpowiednim urzędom (np. Urzędowi Ochrony Danych Osobowych w przypadku RODO czy zespołom CSIRT w ramach dyrektywy NIS2). Jeśli zaniedbano podstawowe procedury bezpieczeństwa, zarząd firmy może ponieść odpowiedzialność prawną, a nawet karną.
+
+### 6. Wpływ na pracowników
+Cyberatak wpływa również bezpośrednio na zatrudnionych:
+* Wzrost poziomu stresu i obciążenia pracą związanego z usuwaniem skutków awarii.
+* W skrajnych przypadkach – ryzyko utraty pracy lub redukcji etatów z powodu drastycznego pogorszenia kondycji finansowej firmy po ataku.
+* Konieczność przechodzenia dodatkowych szkoleń z cyberbezpieczeństwa.
+
+**Podsumowując:** Współczesne cyberataki nie są już tylko problemem działu IT – to realne ryzyko biznesowe, które może doprowadzić nawet do **upadłości przedsiębiorstwa**. Dlatego inwestycje w profilaktykę, backupy oraz edukację pracowników są dziś kluczowe dla przetrwania na rynku.
