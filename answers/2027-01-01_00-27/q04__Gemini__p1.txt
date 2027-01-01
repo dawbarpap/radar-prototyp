@@ -1,0 +1,53 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2027-01-01T00:27:16+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Na polskim rynku cybeubezpieczenie (ubezpieczenie od ryzyka cybernetycznego) oferuje coraz więcej firm ubezpieczeniowych, często we współpracy z wyspecjalizowanymi partnerami technologiczni. Ze względu na rosnącą złożoność tych ryzyk, oferty różnią się zakresem, limitami odpowiedzialności oraz wymaganym poziomem zabezpieczeń po stronie klienta.
+
+Oto główne podmioty i grupy instytucji oferujące cyberubezpieczenia w Polsce:
+
+### 1. Wiodące towarzystwa ubezpieczeniowe (TU)
+Większość dużych, powszechnie znanych ubezpieczycieli posiada w swojej ofercie dedykowane polisy cybernetyczne – zazwyczaj kierowane do małych, średnich i dużych przedsiębiorstw (MŚP oraz korporacji):
+*   **PZU** – oferuje ubezpieczenia chroniące przed skutkami cyberataków, w tym pokrywające koszty przywrócenia danych, przerwy w działalności czy odpowiedzialności cywilnej.
+*   **Allianz** – posiada kompleksowe programy ochrony cybernetycznej (często z międzynarodowym wsparciem ekspertów ds. IT).
+*   **Ergo Hestia** – oferuje rozwiązania ubezpieczeniowe dla firm zabezpieczające m.in. przed wyciekiem danych, atakami typu ransomware czy utratą zysków.
+*   **Warta** – ma w portfolio ubezpieczenia OC oraz dedykowane klauzule i pakiety związane z cyberbezpieczeństwem.
+*   **Generali** – oferuje pakiety ubezpieczeń dla biznesu z ochroną przed ryzykami cyfrowymi.
+*   **Axa Partners / Chubb / AIG** – międzynarodowi giganci ubezpieczeniowi, którzy specjalizują się w zaawansowanych ryzykach cybernetycznych (tzw. *cyber insurance*) dla średnich i dużych przedsiębiorstw, korporacji oraz instytucji finansowych.
+
+### 2. Brokerzy ubezpieczeniowi
+Jeśli firma chce dobrać optymalną polisę, często korzysta z usług **brokerów ubezpieczeniowych** (np. Marsh, Aon, Willis Towers Watson, GrECo, Brokers Union i inni). 
+* Broker nie jest ubezpieczycielem, ale działa w imieniu klienta.
+* Analizuje profil ryzyka przedsiębiorstwa i negocjuje warunki oraz składkę z wieloma Towarzystwami Ubezpieczeniowymi jednocześnie, dopasowując produkt skrojony na miarę (często szyty indywidualnie dla większych podmiotów).
+
+### 3. Banki i instytucje finansowe
+Niektóre banki w Polsce (w ramach współpracy z ubezpieczycielami) oferują uproszczone pakiety cyberubezpieczeń jako dodatek do kont firmowych lub usług bankowości elektronicznej, skierowane głównie do jednoosobowych działalności gospodarczych (JDG) i sektora MŚP.
+
+---
+
+### Co zazwyczaj obejmuje takie ubezpieczenie?
+Oferty poszczególnych podmiotów różnią się detalami, ale standardowy pakiet („cyber risk”) zazwyczaj chroni przed:
+1.  **Kosztam własnymi firmy:**
+    *   Odzyskiwanie utraconych lub uszkodzonych danych i systemów IT.
+    *   Obsługa incydentu (wynagrodzenie zewnętrznych ekspertów ds. IT, informatyki śledczej, negocjatorów okupu przy ransomware).
+    *   Koszty powiadomienia klientów o wycieku danych (zgodnie z RODO).
+    *   Koszty PR (zarządzanie kryzysowe w celu Ochrony wizerunku firmy).
+2.  **Odpowiedzialnością cywilną (OC) wobec osób trzecich:**
+    *   Roszczenia klientów lub kontrahentów za wyciek ich danych osobowych lub poufnych.
+    *   Koszty obrony prawnej i odszkodowania.
+3.  **Przerwaną działalnością gospodarczą:**
+    *   Utracony zysk oraz stałe koszty (np. pensje, czynaše), które firma musi ponosić mimo przestoju spowodowanego atakiem hakerskim.
+4.  **Szantażem cybernetycznym:**
+    *   Pokrycie kosztów okupów (o ile jest to zgodne z prawem i warunkami polisy w danym kraju).
+
+### Na co zwracają uwagę ubezpieczyciele?
+Zanim podmiot ubezpieczeniowy zgodzi się wystawić polisę, zazwyczaj wymaga **audytu bezpieczeństwa IT**. Firmy ubiegające się o cyberubezpieczenie muszą wykazać, że stosują podstawowe zabezpieczenia, takie jak:
+*   Uwierzytelnianie wieloskładnikowe (MFA),
+*   Regularne i bezpieczne kopie zapasowe (backupy offline/odizolowane),
+*   Aktualne oprogramowanie antywirusowe / EDR,
+*   Procedury reagowania na incydenty.
