@@ -1,0 +1,34 @@
+Pytanie: jakie są skutki cyberataku na firmy
+Id pytania: q02
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2027-01-01T06:17:03+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Cyberatak na firmę może nieść ze sobą bardzo poważne konsekwencje, które rzutują nie tylko na bieżącą działalność operacyjną, ale także na finanse, wizerunek i pozycję rynkową przedsiębiorstwa. Skutki te można podzielić na kilka głównych kategorii:
+
+### 1. Skutki finansowe i ekonomiczne
+* **Bezpośrednie straty pieniężne:** Kradzież środków z kont bankowych, okup zapłacony przestępcom (np. w przypadku ataków ransomware) czy koszty odzyskiwania danych.
+* **Przerwa w działalności (przestoje):** Czas, w którym systemy nie działają, oznacza paraliż pracy, brak możliwości realizacji zamówień, obsługi klientów czy produkcji. Każda godzina przestoju to wymierne straty finansowe.
+* **Koszty naprawy i remediacji:** Konieczność zatrudnienia zewnętrznych ekspertów ds. cyberbezpieczeństwa, informatyków śledczych, zakupu nowego sprzętu, oprogramowania czy przebudowy całej infrastruktury IT.
+
+### 2. Konsekwencje prawne i regulacyjne
+* **Kary finansowe:** Wprowadzenie rygorystycznych przepisów (takich jak RODO w Unii Europejskiej czy dyrektywa NIS2) oznacza, że za niedostateczną ochronę danych lub zgłoszenie incydentu z opóźnieniem organy nadzorcze mogą nałożyć ogromne kary pieniężne.
+* **Roszczenia odszkodowawcze:** Klienci, kontrahenci lub pracownicy, których dane wyciekły, mogą wytoczyć firmie procesy sądowe i domagać się odszkodowań za poniesione szkody.
+
+### 3. Strata reputacji i utrata zaufania
+* **Odpływ klientów:** Klienci wolą powierzać swoje dane i pieniądze firmom, które uznają za bezpieczne. Informacja o wycieku danych lub ataku drastycznie nadszarpuje zaufanie do marki.
+* **Reakcja rynku i inwestorów:** W przypadku spółek giełdowych cyberatak zazwyczaj prowadzi do natychmiastowego spadku wartości akcji. Partnerzy biznesowi mogą też wycofać się ze współpracy w obawie o bezpieczeństwo własnych łańcuchów dostaw.
+* **Negatywny rozgłos w mediach:** Szum medialny wokół incydentu budzi długotrwałe, negatywne skojarzenia z nazwą firmy.
+
+### 4. Utrata lub kradzież cennych zasobów (własność intelektualna)
+* **Kradzież danych:** Wyciek wrażliwych danych klientów, haseł, baz danych czy dokumentacji finansowej.
+* **Szpiegostwo przemysłowe:** Utrata sekretów handlowych, patentów, projektów produktów czy strategii rynkowych, co sprawia, że firma traci przewagę konkurencyjną (konkurencja może wejść w posiadanie owoców lat pracy badawczo-rozwojowej za bezcen).
+
+### 5. Wpływ na pracowników
+* **Spadek morale i stres:** Pracownicy mogą odczuwać niepewność co do stabilności zatrudnienia, a także borykać się z dodatkowymi obowiązkami wynikającymi z awarii systemów i przejściem na tryb awaryjny (np. praca ręczna).
+* **Wyciek danych osobowych pracowników:** Ataki często obejmują kradzież skanów dowodów, adresów, numerów PESEL czy historii wynagrodzeń pracowników, co naraża ich na kradzież tożsamości.
+
+W skrajnych przypadkach – zwłaszcza dla małych i średnich przedsiębiorstw, które nie mają poduszki finansowej ani kopii zapasowych – koszty i straty wywołane cyberatakiem są tak druzgocące, że **prowadzą do bankructwa i całkowitego zamknięcia firmy** w ciągu kilku miesięcy od incydentu.
