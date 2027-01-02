@@ -1,0 +1,48 @@
+Pytanie: jakie podmioty oferują cybeubezpieczenie
+Id pytania: q04
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2027-01-02T18:10:13+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Na polskim rynku cybeubezpieczenie (ubezpieczenie ryzyka cybernetycznego) oferuje coraz więcej firm, zarówno tradycyjnych ubezpieczycieli, jak i wyspecjalizowanych brokerów oraz instytucji finansowych. Ze względu na rosnącą skalę zagrożeń cyfrowych, większość dużych zakładów ubezpieczeń ma je w swojej stałej ofercie dla firm (a sporadycznie także dla klientów indywidualnych).
+
+Oto podmioty i instytucje, u których można wykupić cyberubezpieczenie:
+
+### 1. Tradycyjne towarzystwa ubezpieczeniowe (TU) działające w Polsce
+Większość wiodących ubezpieczycieli posiada dedykowane produkty dla małych, średnich, jak i dużych przedsiębiorstw (często pod różnymi nazwami handlowymi, np. *Cyber Safe*, *Cyber Risk* itp.):
+*   **PZU** – oferuje ubezpieczenia chroniące m.in. przed skutkami cyberataków, wyciekiem danych czy przerwą w działalności.
+*   **Warta** – posiada w ofercie ubezpieczenia odpowiedzialności cywilnej i ryzyk cyfrowych dla biznesu.
+*   **Ergo Hestia** – oferuje ochronę m.in. w ramach kompleksowych ubezpieczeń dla firm (np. *Firma z Hestią* z opcjami cyber).
+*   **Allianz** – globalny ubezpieczyciel z silną ofertą w zakresie ryzyk cybernetycznych dla korporacji i MŚP.
+*   **Generali** – posiada rozwiązania chroniące przed skutkami cyberprzestępczości.
+*   **Axa Partners / TUZ / Compensa / InterRisk** – wiele z tych towarzystw wprowadziło do ofert pakiety skierowane do mniejszych firm (np. sklepów internetowych, biur rachunkowych).
+
+### 2. Globalni giganci ubezpieczeniowi (dla średnich i dużych przedsiębiorstw)
+Dla dużych korporacji, instytucji finansowych czy firm o globalnym zasięgu polisy są często aranżowane przez wyspecjalizowanych globalnych ubezpieczycieli i reasekuratorów, takich jak:
+*   **AIG** (pionier i jeden z liderów ubezpieczeń cyber na świecie),
+*   **Chubb**,
+*   **Beazley**,
+*   **Zurich**.
+
+### 3. Brokerzy ubezpieczeniowi
+Jeśli firma nie chce samodzielnie szukać odpowiedniej polisy, korzysta z usług **brokerów ubezpieczeniowych** (np. *Marsh, Aon, Willis Towers Watson (WTW), Brokers Union* czy mniejsi, krajowi brokerzy). Broker działa w imieniu klienta:
+*   Analizuje profil ryzyka firmy i jej infrastrukturę IT.
+*   Porównuje oferty od wielu różnych ubezpieczycieli.
+*   Negocjuje warunki polisy oraz pomaga w likwidacji szkody w razie ataku.
+
+### 4. Alternatywne kanały (Banki i firmy telekomunikacyjne)
+W ramach partnerstw strategicznych, proste pakiety cyberbezpieczeństwa (często połączone z ochroną konta bankowego, pomocą informatyczną lub podstawową polisą) oferują czasem:
+*   **Banki** – dla klientów firmowych (np. jako dodatek do konta biznesowego).
+*   **Operatorzy telekomunikacyjni** – oferujący usługi typu "bezpieczny internet" z elementami ochrony ubezpieczeniowej dla firm.
+
+---
+
+### Na co zwracają uwagę te podmioty przy wycenie?
+Zanim podmiot ubezpieczeniowy wystawi polisę, zazwyczaj wymaga przejścia audytu bezpieczeństwa (wypełnienia szczegółowej ankiety). Ocenia się m.in.:
+*   Stosowanie uwierzytelniania wieloskładnikowego (MFA).
+*   Regularność i bezpieczeństwo kopii zapasowych (backupów – zwłaszcza offline).
+*   Aktualność oprogramowania i systemów antywirusowych.
+*   Procedury reagowania na incydenty i przeszkolenie pracowników.
