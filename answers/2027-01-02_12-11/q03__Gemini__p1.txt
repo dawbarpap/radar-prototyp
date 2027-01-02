@@ -1,0 +1,54 @@
+Pytanie: jak się ochronić przed cyberatakiem jako firma
+Id pytania: q03
+Model: Gemini (gemini/gemini-2.5-flash)
+Tryb wyszukiwania: natywne wyszukiwanie (Google Search grounding)
+Data (UTC): 2027-01-02T12:11:50+00:00
+Powtórzenie: 1
+Status: OK
+============================================================
+
+Ochrona firmy przed cyberatakiem wymaga podejścia wielowarstwowego, obejmującego zarówno **technologię**, **procedury**, jak i **ludzi** (ponieważ to człowiek jest najczęściej najsłabszym ogniwem). 
+
+Oto kompleksowy przewodnik, jak zabezpieczyć przedsiębiorstwo, podzielony na kluczowe obszary:
+
+---
+
+### 1. Budowanie świadomości pracowników (Human Firewall)
+Większość ataków (np. phising, ransomware) zaczyna się od błędu pracownika.
+* **Regularne szkolenia:** Organizuj szkolenia z cyberbezpieczeństwa dla zespołu. Ucz ich, jak rozpoznawać podejrzane maile, linki i załączniki.
+* **Testy podatności:** Przeprowadzaj kontrolowane, próbne ataki phishingowe, aby sprawdzić, jak zachowują się pracownicy i kto wymaga dodatkowego wsparcia.
+* **Zasada ograniczonego zaufania:** Ucz pracowników, aby zawsze weryfikowali nietypowe prośby (np. nagła prośba prezesa o przelew lub zmianę numeru konta, wysłana mailem).
+
+### 2. Bezpieczeństwo dostępu i uwierzytelnianie
+* **Uwierzytelnianie wieloskładnikowe (MFA / 2FA):** Włącz MFA wszędzie, gdzie to możliwe – do poczty e-mail, systemu CRM, kont bankowych i dostępu do sieci VPN. To najprostsza i najbardziej efektywna blokada przed włamaniem (nawet jeśli ktoś pozna hasło, nie zaloguje się bez kodu z telefonu).
+* **Polityka silnych haseł:** Wymagaj stosowania skomplikowanych haseł i regularnej ich zmiany (lub stosowania menedżerów haseł w firmie).
+* **Zasada najmniejszego uprzywilejowania:** Pracownicy powinni mieć dostęp tylko do takich zasobów, które są im niezbędne do wykonywania obowiązków.
+
+### 3. Aktualizacje i ochrona stacji roboczych
+* **Zarządzanie łatające (Patch Management):** Regularnie aktualizuj systemy operacyjne, oprogramowanie biurowe oraz przeglądarki. Hakerzy często wykorzystują znane luki, na które dawno są już dostępne poprawki producentów.
+* **Oprogramowanie antywirusowe / EDR:** Zainstaluj nowoczesne rozwiązania klasy EDR (Endpoint Detection and Response) lub XDR, które potrafią wykryć nietypowe zachowania na komputerach, a nie tylko znane wirusy.
+* **Zarządzanie urządzeniami mobilnymi (MDM):** Jeśli pracownicy korzystają z telefonów lub laptopów służbowych (lub prywatnych do celów służbowych – BYOD), zabezpiecz je centralnie.
+
+### 4. Backup (Kopia zapasowa) – Twoja ostateczna deska ratunku
+W przypadku ataku ransomware (zaszyfrowanie danych i żądanie okupu), dobrze zrobiony backup to jedyna rzecz, która chroni firmę przed bankructwem lub utratą dorobku życia.
+* **Zasada 3-2-1:** 
+  * Miej co najmniej **3 kopie** danych.
+  * Zapisane na **2 różnych nośnikach**.
+  * W tym **1 kopię offline** (odizolowaną od sieci / tzw. *air-gapped*), której haker nie zaszyfruje, nawet jeśli przejdzie całą sieć firmową.
+* **Regularne testy przywracania:** Backup, który nie został przetestowany pod kątem odtworzenia danych, w zasadzie nie istnieje. Regularnie sprawdzaj, czy pliki dają się poprawnie przywrócić.
+
+### 5. Bezpieczeństwo sieci i infrastruktury
+* **Segmentacja sieci:** Podziel sieć firmową na mniejsze podsieci. Jeśli haker wejdzie do sieci dla gości lub na komputer jednego pracownika, segmentacja uniemożliwi mu łatwe przejście do głównych baz danych firmy.
+* **Bezpieczny VPN i zapora sieciowa (Firewall):** Zadbaj o profesjonalny firewall na styku z internetem oraz szyfrowane połączenia VPN dla pracowników pracujących zdalnie.
+* **Wyłączenie zbędnych usług:** Jeśli nie korzystasz z konkretnych portów czy protokołów (np. RDP wystawione bezpośrednio do internetu – główny wektor ataków ransomware), natychmiast je zamknij.
+
+### 6. Procedury na wypadek incydentu (Incident Response)
+Cyberprzestępców nie da się w 100% wykluczyć. Kluczowe jest to, jak szybko zareagujesz.
+* **Plan awaryjny:** Miej spisany scenariusz: *co robimy, jeśli systemy zostaną zaszyfrowane, a dane wyciekną?*
+* **Kto decyduje?** Wyznacz osobę lub zespół odpowiedzialny za kontakt z mediami, klientami, organami ścigania (Policja, CERT Polska) oraz Urzędem Ochrony Danych Osobowych (UODO – jeśli doszło do wycieku danych osobowych).
+
+### Od czego zacząć? (Kroki priorytetowe):
+1. Włącz **MFA** na poczcie i kontach krytycznych.
+2. Upewnij się, że masz **aktualny backup** odizolowany od sieci.
+3. Zrób szybkie, podstawowe **szkolenie z phishingu** dla pracowników.
+4. Zleć audyt bezpieczeństwa zewnętrznej firmie (tzw. *penetration testing*), aby wykryć najsłabsze punkty w Twojej infrastrukturze.
